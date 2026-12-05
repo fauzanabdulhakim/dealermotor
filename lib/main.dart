@@ -1,7 +1,7 @@
 // Titik masuk utama aplikasi dealermotor.
 // Mengonfigurasi MultiProvider dependensi injeksi, MaterialApp, tema global, dan Splash Screen.
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 import 'core/theme/app_theme.dart';
 import 'data/datasources/local_motor_data_source.dart';

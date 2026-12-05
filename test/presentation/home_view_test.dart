@@ -2,7 +2,7 @@
 // Memverifikasi interaksi antarmuka beranda, SearchBar, tab kategori,
 // carousel promosi, dan responsivitas grid motor.
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:dealermotor/presentation/viewmodels/home_view_model.dart';
 import 'package:dealermotor/presentation/views/home_view.dart';

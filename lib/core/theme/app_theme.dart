@@ -1,7 +1,7 @@
 // Konfigurasi tema terpusat untuk aplikasi dealermotor.
 // Menerapkan Material 3 dan palet warna merah khas dealer motor Honda/Bike Deal.
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../../domain/models/motor_category.dart';
 
 /// Kelas penyedia tema aplikasi (terpusat).

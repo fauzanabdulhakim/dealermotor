@@ -1,7 +1,7 @@
 // File: home.dart
 // Menghubungkan implementasi tampilan beranda ke HomeView baru berbasis pola MVVM Clean Architecture.
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'presentation/views/home_view.dart';
 
 export 'presentation/views/home_view.dart';

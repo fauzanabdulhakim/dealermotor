@@ -1,7 +1,7 @@
 // Pengujian widget untuk MotorGridWidget.
 // Memverifikasi perhitungan kolom responsif berdasarkan lebar layar dan tampilan empty state.
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:dealermotor/domain/models/motor.dart';
 import 'package:dealermotor/domain/models/motor_category.dart';

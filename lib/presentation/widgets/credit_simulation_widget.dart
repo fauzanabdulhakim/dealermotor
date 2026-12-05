@@ -2,7 +2,7 @@
 // Menyediakan kontrol slider DP interaktif, pemilihan tenor leasing,
 // kartu ringkasan estimasi angsuran bulanan, dan tombol kontak sales langsung ke WhatsApp.
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 import '../../domain/services/credit_calculator_service.dart';
 import '../viewmodels/detail_view_model.dart';
@@ -290,8 +290,18 @@ class CreditSimulationWidget extends StatelessWidget {
                   borderRadius: BorderRadius.circular(12.0),
                 ),
               ),
-              onPressed: () {
-                viewModel.contactSalesViaWhatsApp();
+              onPressed: () async {
+                final launched = await viewModel.contactSalesViaWhatsApp();
+                if (!launched && context.mounted) {
+                  ScaffoldMessenger.of(context).showSnackBar(
+                    const SnackBar(
+                      content: Text(
+                        'Gagal membuka WhatsApp. Pastikan aplikasi WhatsApp terpasang atau coba lagi nanti.',
+                      ),
+                      behavior: SnackBarBehavior.floating,
+                    ),
+                  );
+                }
               },
               child: const Text(
                 'Konsultasi Sales via WhatsApp',

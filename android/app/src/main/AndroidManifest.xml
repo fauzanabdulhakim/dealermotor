@@ -1,9 +1,17 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
     <uses-permission android:name="android.permission.INTERNET" />
-    
+
+    <!-- Deklarasi visibilitas paket untuk membuka tautan HTTPS (WhatsApp/browser) pada Android 11+ -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:scheme="https" />
+        </intent>
+    </queries>
+
     <application
-        android:label="dealermotor"
+        android:label="Motor Bike Deal"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity

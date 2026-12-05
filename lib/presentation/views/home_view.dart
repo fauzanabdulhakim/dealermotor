@@ -2,7 +2,7 @@
 // Menerapkan pola MVVM dengan integrasi HomeViewModel, isolasi carousel promosi,
 // tab filter kategori responsif, dan grid katalog motor multi-platform.
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 import '../../data/datasources/local_motor_data_source.dart';
 import '../../data/repositories/motor_repository_impl.dart';

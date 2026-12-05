@@ -2,7 +2,7 @@
 // Menampilkan gambar beranimasi Hero, badge kategori, nama model, dan harga OTR terformat Rupiah.
 
 import 'package:cached_network_image/cached_network_image.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../../domain/models/motor.dart';
 
 /// Kartu katalog sepeda motor elegan berbasis Material 3.

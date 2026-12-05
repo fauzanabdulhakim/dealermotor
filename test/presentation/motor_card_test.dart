@@ -2,7 +2,7 @@
 // Memverifikasi tampilan nama motor, badge kategori, harga terformat Rupiah,
 // konfigurasi tag Hero, serta aksi interaksi tap.
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:dealermotor/domain/models/motor.dart';
 import 'package:dealermotor/domain/models/motor_category.dart';

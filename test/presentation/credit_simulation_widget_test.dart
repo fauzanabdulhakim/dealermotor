@@ -6,7 +6,7 @@ import 'package:dealermotor/domain/models/motor.dart';
 import 'package:dealermotor/domain/models/motor_category.dart';
 import 'package:dealermotor/presentation/viewmodels/detail_view_model.dart';
 import 'package:dealermotor/presentation/widgets/credit_simulation_widget.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:provider/provider.dart';
 import 'package:url_launcher/url_launcher.dart';
@@ -132,6 +132,24 @@ void main() {
       await tester.pumpAndSettle();
 
       expect(whatsAppLaunched, isTrue);
+    });
+
+    testWidgets('Menampilkan SnackBar informatif jika peluncuran WhatsApp gagal', (tester) async {
+      final failingViewModel = DetailViewModel(
+        motor: testMotor,
+        urlLauncher: (uri, {mode = LaunchMode.platformDefault}) async {
+          return false;
+        },
+      );
+
+      await tester.pumpWidget(buildTestableWidget(failingViewModel));
+      await tester.pumpAndSettle();
+
+      await tester.tap(find.byKey(const ValueKey('whatsapp_consultation_button')));
+      await tester.pumpAndSettle();
+
+      expect(find.byType(SnackBar), findsOneWidget);
+      expect(find.textContaining('Gagal membuka WhatsApp'), findsOneWidget);
     });
   });
 }

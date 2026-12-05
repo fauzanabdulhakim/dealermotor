@@ -1,7 +1,7 @@
 // Pengujian widget untuk PromoCarouselWidget.
 // Memverifikasi perenderan banner promosi dan isolasi indikator titik (dot indicator).
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:dealermotor/domain/models/banner_promo.dart';
 import 'package:dealermotor/presentation/widgets/promo_carousel_widget.dart';

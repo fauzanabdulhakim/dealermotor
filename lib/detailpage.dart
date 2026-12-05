@@ -2,7 +2,7 @@
 // Menghubungkan implementasi halaman detail warisan ke DetailView baru berbasis MVVM Clean Architecture.
 // Mengeliminasi crash runtime Hero duplicate tag dan batas tinggi statis TabBarView.
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'domain/models/motor.dart';
 import 'model/motordata.dart';
 import 'presentation/views/detail_view.dart';

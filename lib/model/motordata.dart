@@ -642,7 +642,6 @@ final List<MotorData> maticData = [
           'Fitur': 'Rem Depan',
           'Detail': 'Hidrolis, single 256mm disc - ABS'
         },
-        {'Fitur': 'Rem Belakang', 'Detail': 'Tromol'},
         {'Fitur': 'Rem Belakang', 'Detail': 'Hidrolis, single 240mm disc - ABS'},
       ],
       'Dimensi & Berat': [
@@ -887,552 +886,552 @@ final List<MotorData> sportData = [
   MotorData(
     imageUrls: [
       'https://ik.imagekit.io/zlt25mb52fx/ahmcdn/tr:w-550,f-auto/uploads/product/thumbnail/fa-ahm-sport-mid-thumbnail-400x300pxl-ys-3-20122022-114842.png',
-      'https://ik.imagekit.io/zlt25mb52fx/ahmcdn/uploads/product-draft/colors/deluxe-green-3-01022023-085857.jpg',
     ],
     name: 'CB150X',
     price: 'Rp 33.910.000',
     specifications: {
       'Mesin': [
-        {'Fitur': 'Tipe Mesin', 'Detail': '4 - Langkah, SOHC, eSP'},
-        {'Fitur': 'Volume Langkah', 'Detail': '109,5CC'},
-        {'Fitur': 'Sistem Suplai Bahan Bakar', 'Detail': 'Injeksi (PGM-FI)'},
-        {'Fitur': 'Diameter X Langkah', 'Detail': '47.0 x 63.1 mm'},
-        {'Fitur': 'Tipe Transmisi', 'Detail': 'Otomatis, V-Matic'},
-        {'Fitur': 'Rasio Kompresi', 'Detail': '10.0 : 1'},
-        {'Fitur': 'Daya Maksimum', 'Detail': '6.6 kW (9.0 PS)/7.500 rpm'},
-        {'Fitur': 'Torsi Maksimum', 'Detail': '9.3 N,m (0.95 kgf.m)/5.500 rpm'},
-        {'Fitur': 'Tipe Starter', 'Detail': 'Elektrik dan Kick Starter'},
+        {'Fitur': 'Tipe Mesin', 'Detail': '4-Langkah, DOHC 4-Katup, Silinder Tunggal'},
+        {'Fitur': 'Volume Langkah', 'Detail': '149,16 cc'},
+        {'Fitur': 'Sistem Suplai Bahan Bakar', 'Detail': 'PGM-FI (Programmed Fuel Injection)'},
+        {'Fitur': 'Diameter X Langkah', 'Detail': '57,3 x 57,843 mm'},
+        {'Fitur': 'Tipe Transmisi', 'Detail': 'Manual, 6-Kecepatan'},
+        {'Fitur': 'Pola Perpindahan Gigi', 'Detail': '1 - N - 2 - 3 - 4 - 5 - 6'},
+        {'Fitur': 'Rasio Kompresi', 'Detail': '11,3 : 1'},
+        {'Fitur': 'Daya Maksimum', 'Detail': '11,5 kW (15,6 PS) / 9.000 rpm'},
+        {'Fitur': 'Torsi Maksimum', 'Detail': '13,8 Nm (1,41 kgf.m) / 7.000 rpm'},
+        {'Fitur': 'Tipe Starter', 'Detail': 'Elektrik'},
+        {'Fitur': 'Sistem Pendingin', 'Detail': 'Pendingin Cairan (Liquid Cooled) dengan Auto Fan'},
         {
           'Fitur': 'Tipe Kopling',
-          'Detail': 'Otomatis, Sentrifugal, Tipe Kering'
+          'Detail': 'Multiple Wet Clutch with Coil Spring'
         },
       ],
       'Rangka & Kaki-kaki': [
         {
           'Fitur': 'Tipe Rangka',
-          'Detail': 'Tulang Punggung eSAF (enhance Smart Architecture Frame)'
+          'Detail': 'Diamond (Truss) Steel'
         },
-        {'Fitur': 'Tipe Suspensi Depan', 'Detail': 'Teleskopik'},
+        {'Fitur': 'Tipe Suspensi Depan', 'Detail': 'Showa 37mm Inverted Telescopic (150 mm stroke)'},
         {
           'Fitur': 'Tipe Suspensi Belakang',
-          'Detail': 'Lengan Ayun dengan Peredam Kejut Tunggal'
+          'Detail': 'Lengan Ayun dengan Suspensi Tunggal (Sistem Pro-Link)'
         },
-        {'Fitur': 'Ukuran Ban Depan', 'Detail': '80/90 14 M/C Tubeless'},
-        {'Fitur': 'Ukuran Ban Belakang', 'Detail': '90/90 14 M/C Tubeless'},
+        {'Fitur': 'Ukuran Ban Depan', 'Detail': '100/80-17M/C 52P Tubeless'},
+        {'Fitur': 'Ukuran Ban Belakang', 'Detail': '130/70-17M/C 62P Tubeless'},
         {
           'Fitur': 'Rem Depan',
-          'Detail': 'Cakram Hidrolik dengan Piston Tunggal'
+          'Detail': 'Wavy Disc Brake'
         },
-        {'Fitur': 'Rem Belakang', 'Detail': 'Tromol'},
-        {'Fitur': 'Sistem Pengereman', 'Detail': 'Combi Brake System'},
+        {'Fitur': 'Rem Belakang', 'Detail': 'Wavy Disc Brake'},
       ],
       'Dimensi & Berat': [
         {
           'Fitur': 'Panjang X Lebar X Tinggi',
-          'Detail': '1.877 x 669 x 1.074 mm (BeAT)'
+          'Detail': '2.031 x 796 x 1.309 mm'
         },
-        {'Fitur': 'Tinggi Tempat Duduk', 'Detail': '740 mm'},
-        {'Fitur': 'Jarak Sumbu Roda', 'Detail': '1.256 mm'},
-        {'Fitur': 'Jarak Terendah Ke Tanah', 'Detail': '147 mm'},
-        {'Fitur': 'Curb Weight', 'Detail': '89 Kg'},
+        {'Fitur': 'Tinggi Tempat Duduk', 'Detail': '817 mm'},
+        {'Fitur': 'Jarak Sumbu Roda', 'Detail': '1.315 mm'},
+        {'Fitur': 'Jarak Terendah Ke Tanah', 'Detail': '181 mm'},
+        {'Fitur': 'Curb Weight', 'Detail': '139 kg'},
       ],
       'Kapasitas': [
-        {'Fitur': 'Kapasitas Tangki Bahan Bakar', 'Detail': '4.2 Liter'},
+        {'Fitur': 'Kapasitas Tangki Bahan Bakar', 'Detail': '12 Liter'},
         {
           'Fitur': 'Kapasitas Minyak Pelumas',
-          'Detail': '0.65 Liter (Penggantian Periodik)'
+          'Detail': '1,1 Liter (Penggantian Periodik)'
         },
       ],
       'Kelistrikan': [
         {
           'Fitur': 'Tipe Baterai Atau Aki',
-          'Detail': 'BeAT MF 12V-3Ah (Tipe CBS) MF 12V-5Ah (Tipe CBS-ISS)'
+          'Detail': 'MF-Wet 12V-5Ah'
         },
-        {'Fitur': 'Sistem Pengapian', 'Detail': 'Full Transisterized, Baterai'},
-        {'Fitur': 'Tipe Busi', 'Detail': 'NGK MR9C-9N/DENSO U27EPR9-N9'},
+        {'Fitur': 'Sistem Pengapian', 'Detail': 'Full Transistorized'},
+        {'Fitur': 'Tipe Busi', 'Detail': 'NGK MR9C-9N atau ND U27EPR-N9'},
       ]
     },
   ),
   MotorData(
     imageUrls: [
       'https://ik.imagekit.io/zlt25mb52fx/ahmcdn/tr:w-550,f-auto/uploads/product/thumbnail/thumbnail-motor-new-crf150l-1-25102021-084848.png',
-      'https://ik.imagekit.io/zlt25mb52fx/ahmcdn/uploads/product-draft/colors/deluxe-green-3-01022023-085857.jpg',
     ],
     name: 'CRF150L',
     price: 'Rp 35.930.000',
     specifications: {
       'Mesin': [
-        {'Fitur': 'Tipe Mesin', 'Detail': '4 - Langkah, SOHC, eSP'},
-        {'Fitur': 'Volume Langkah', 'Detail': '109,5CC'},
-        {'Fitur': 'Sistem Suplai Bahan Bakar', 'Detail': 'Injeksi (PGM-FI)'},
-        {'Fitur': 'Diameter X Langkah', 'Detail': '47.0 x 63.1 mm'},
-        {'Fitur': 'Tipe Transmisi', 'Detail': 'Otomatis, V-Matic'},
-        {'Fitur': 'Rasio Kompresi', 'Detail': '10.0 : 1'},
-        {'Fitur': 'Daya Maksimum', 'Detail': '6.6 kW (9.0 PS)/7.500 rpm'},
-        {'Fitur': 'Torsi Maksimum', 'Detail': '9.3 N,m (0.95 kgf.m)/5.500 rpm'},
-        {'Fitur': 'Tipe Starter', 'Detail': 'Elektrik dan Kick Starter'},
+        {'Fitur': 'Tipe Mesin', 'Detail': '4-Langkah, SOHC, Satu Silinder'},
+        {'Fitur': 'Volume Langkah', 'Detail': '149,15 cc'},
+        {'Fitur': 'Sistem Suplai Bahan Bakar', 'Detail': 'PGM-FI (Programmed Fuel Injection)'},
+        {'Fitur': 'Diameter X Langkah', 'Detail': '57,3 x 57,8 mm'},
+        {'Fitur': 'Tipe Transmisi', 'Detail': 'Manual, 5-Kecepatan'},
+        {'Fitur': 'Pola Perpindahan Gigi', 'Detail': '1 - N - 2 - 3 - 4 - 5'},
+        {'Fitur': 'Rasio Kompresi', 'Detail': '9,5 : 1'},
+        {'Fitur': 'Daya Maksimum', 'Detail': '9,51 kW (12,91 PS) / 8.000 rpm'},
+        {'Fitur': 'Torsi Maksimum', 'Detail': '12,43 Nm (1,27 kgf.m) / 6.500 rpm'},
+        {'Fitur': 'Tipe Starter', 'Detail': 'Pedal dan Elektrik'},
+        {'Fitur': 'Sistem Pendingin', 'Detail': 'Pendingin Udara'},
         {
           'Fitur': 'Tipe Kopling',
-          'Detail': 'Otomatis, Sentrifugal, Tipe Kering'
+          'Detail': 'Manual, Multiplate Wet Clutch'
         },
       ],
       'Rangka & Kaki-kaki': [
         {
           'Fitur': 'Tipe Rangka',
-          'Detail': 'Tulang Punggung eSAF (enhance Smart Architecture Frame)'
+          'Detail': 'Semi Double Cradle'
         },
-        {'Fitur': 'Tipe Suspensi Depan', 'Detail': 'Teleskopik'},
+        {'Fitur': 'Tipe Suspensi Depan', 'Detail': 'Showa 37mm Inverted Telescopic (225 mm stroke)'},
         {
           'Fitur': 'Tipe Suspensi Belakang',
-          'Detail': 'Lengan Ayun dengan Peredam Kejut Tunggal'
+          'Detail': 'Monosuspension dengan Sistem Pro-Link (207 mm travel)'
         },
-        {'Fitur': 'Ukuran Ban Depan', 'Detail': '80/90 14 M/C Tubeless'},
-        {'Fitur': 'Ukuran Ban Belakang', 'Detail': '90/90 14 M/C Tubeless'},
+        {'Fitur': 'Ukuran Ban Depan', 'Detail': '2.75 - 21 45P (dengan ban dalam)'},
+        {'Fitur': 'Ukuran Ban Belakang', 'Detail': '4.10 - 18 59P (dengan ban dalam)'},
         {
           'Fitur': 'Rem Depan',
-          'Detail': 'Cakram Hidrolik dengan Piston Tunggal'
+          'Detail': 'Cakram Hidrolik Wavy 240 mm'
         },
-        {'Fitur': 'Rem Belakang', 'Detail': 'Tromol'},
-        {'Fitur': 'Sistem Pengereman', 'Detail': 'Combi Brake System'},
+        {'Fitur': 'Rem Belakang', 'Detail': 'Cakram Hidrolik Wavy 220 mm'},
       ],
       'Dimensi & Berat': [
         {
           'Fitur': 'Panjang X Lebar X Tinggi',
-          'Detail': '1.877 x 669 x 1.074 mm (BeAT)'
+          'Detail': '2.119 x 793 x 1.153 mm'
         },
-        {'Fitur': 'Tinggi Tempat Duduk', 'Detail': '740 mm'},
-        {'Fitur': 'Jarak Sumbu Roda', 'Detail': '1.256 mm'},
-        {'Fitur': 'Jarak Terendah Ke Tanah', 'Detail': '147 mm'},
-        {'Fitur': 'Curb Weight', 'Detail': '89 Kg'},
+        {'Fitur': 'Tinggi Tempat Duduk', 'Detail': '869 mm'},
+        {'Fitur': 'Jarak Sumbu Roda', 'Detail': '1.375 mm'},
+        {'Fitur': 'Jarak Terendah Ke Tanah', 'Detail': '285 mm'},
+        {'Fitur': 'Curb Weight', 'Detail': '122 kg'},
       ],
       'Kapasitas': [
-        {'Fitur': 'Kapasitas Tangki Bahan Bakar', 'Detail': '4.2 Liter'},
+        {'Fitur': 'Kapasitas Tangki Bahan Bakar', 'Detail': '7,2 Liter'},
         {
           'Fitur': 'Kapasitas Minyak Pelumas',
-          'Detail': '0.65 Liter (Penggantian Periodik)'
+          'Detail': '1,0 Liter (Penggantian Periodik)'
         },
       ],
       'Kelistrikan': [
         {
           'Fitur': 'Tipe Baterai Atau Aki',
-          'Detail': 'BeAT MF 12V-3Ah (Tipe CBS) MF 12V-5Ah (Tipe CBS-ISS)'
+          'Detail': 'MF 12V-3,5Ah'
         },
-        {'Fitur': 'Sistem Pengapian', 'Detail': 'Full Transisterized, Baterai'},
-        {'Fitur': 'Tipe Busi', 'Detail': 'NGK MR9C-9N/DENSO U27EPR9-N9'},
+        {'Fitur': 'Sistem Pengapian', 'Detail': 'Full Transistorized'},
+        {'Fitur': 'Tipe Busi', 'Detail': 'NGK MR9C-9N atau ND U27EPR-N9'},
       ]
     },
   ),
   MotorData(
     imageUrls: [
       'https://ik.imagekit.io/zlt25mb52fx/ahmcdn/tr:w-550,f-auto/uploads/product/thumbnail/thumbnail-50845-24112022-071000.png',
-      'https://ik.imagekit.io/zlt25mb52fx/ahmcdn/uploads/product-draft/colors/deluxe-green-3-01022023-085857.jpg',
     ],
     name: 'CBR150R',
     price: 'Rp 37.283.000',
     specifications: {
       'Mesin': [
-        {'Fitur': 'Tipe Mesin', 'Detail': '4 - Langkah, SOHC, eSP'},
-        {'Fitur': 'Volume Langkah', 'Detail': '109,5CC'},
-        {'Fitur': 'Sistem Suplai Bahan Bakar', 'Detail': 'Injeksi (PGM-FI)'},
-        {'Fitur': 'Diameter X Langkah', 'Detail': '47.0 x 63.1 mm'},
-        {'Fitur': 'Tipe Transmisi', 'Detail': 'Otomatis, V-Matic'},
-        {'Fitur': 'Rasio Kompresi', 'Detail': '10.0 : 1'},
-        {'Fitur': 'Daya Maksimum', 'Detail': '6.6 kW (9.0 PS)/7.500 rpm'},
-        {'Fitur': 'Torsi Maksimum', 'Detail': '9.3 N,m (0.95 kgf.m)/5.500 rpm'},
-        {'Fitur': 'Tipe Starter', 'Detail': 'Elektrik dan Kick Starter'},
+        {'Fitur': 'Tipe Mesin', 'Detail': '4-Langkah, DOHC 4-Katup'},
+        {'Fitur': 'Volume Langkah', 'Detail': '149,16 cc'},
+        {'Fitur': 'Sistem Suplai Bahan Bakar', 'Detail': 'PGM-FI (Programmed Fuel Injection)'},
+        {'Fitur': 'Diameter X Langkah', 'Detail': '57,3 x 57,8 mm'},
+        {'Fitur': 'Tipe Transmisi', 'Detail': 'Manual, 6-Kecepatan'},
+        {'Fitur': 'Pola Perpindahan Gigi', 'Detail': '1 - N - 2 - 3 - 4 - 5 - 6'},
+        {'Fitur': 'Rasio Kompresi', 'Detail': '11,3 : 1'},
+        {'Fitur': 'Daya Maksimum', 'Detail': '12,6 kW (17,1 PS) / 9.000 rpm'},
+        {'Fitur': 'Torsi Maksimum', 'Detail': '14,4 Nm (1,47 kgf.m) / 7.000 rpm'},
+        {'Fitur': 'Tipe Starter', 'Detail': 'Elektrik'},
+        {'Fitur': 'Sistem Pendingin', 'Detail': 'Pendingin Cairan dengan Auto Fan'},
         {
           'Fitur': 'Tipe Kopling',
-          'Detail': 'Otomatis, Sentrifugal, Tipe Kering'
+          'Detail': 'Wet Multiplate with Assist/Slipper Clutch'
         },
       ],
       'Rangka & Kaki-kaki': [
         {
           'Fitur': 'Tipe Rangka',
-          'Detail': 'Tulang Punggung eSAF (enhance Smart Architecture Frame)'
+          'Detail': 'Diamond (Truss) Frame'
         },
-        {'Fitur': 'Tipe Suspensi Depan', 'Detail': 'Teleskopik'},
+        {'Fitur': 'Tipe Suspensi Depan', 'Detail': 'Showa 37mm Inverted Telescopic (SFF-BP)'},
         {
           'Fitur': 'Tipe Suspensi Belakang',
-          'Detail': 'Lengan Ayun dengan Peredam Kejut Tunggal'
+          'Detail': 'Lengan Ayun dengan Suspensi Tunggal (Sistem Pro-Link)'
         },
-        {'Fitur': 'Ukuran Ban Depan', 'Detail': '80/90 14 M/C Tubeless'},
-        {'Fitur': 'Ukuran Ban Belakang', 'Detail': '90/90 14 M/C Tubeless'},
+        {'Fitur': 'Ukuran Ban Depan', 'Detail': '100/80-17M/C 52P Tubeless'},
+        {'Fitur': 'Ukuran Ban Belakang', 'Detail': '130/70-17M/C 62P Tubeless'},
         {
           'Fitur': 'Rem Depan',
-          'Detail': 'Cakram Hidrolik dengan Piston Tunggal'
+          'Detail': 'Wavy Disc Brake (ABS pada tipe ABS)'
         },
-        {'Fitur': 'Rem Belakang', 'Detail': 'Tromol'},
-        {'Fitur': 'Sistem Pengereman', 'Detail': 'Combi Brake System'},
+        {'Fitur': 'Rem Belakang', 'Detail': 'Wavy Disc Brake (ABS pada tipe ABS)'},
       ],
       'Dimensi & Berat': [
         {
           'Fitur': 'Panjang X Lebar X Tinggi',
-          'Detail': '1.877 x 669 x 1.074 mm (BeAT)'
+          'Detail': '1.983 x 700 x 1.077 mm'
         },
-        {'Fitur': 'Tinggi Tempat Duduk', 'Detail': '740 mm'},
-        {'Fitur': 'Jarak Sumbu Roda', 'Detail': '1.256 mm'},
-        {'Fitur': 'Jarak Terendah Ke Tanah', 'Detail': '147 mm'},
-        {'Fitur': 'Curb Weight', 'Detail': '89 Kg'},
+        {'Fitur': 'Tinggi Tempat Duduk', 'Detail': '782 mm'},
+        {'Fitur': 'Jarak Sumbu Roda', 'Detail': '1.310 mm'},
+        {'Fitur': 'Jarak Terendah Ke Tanah', 'Detail': '160 mm'},
+        {'Fitur': 'Curb Weight', 'Detail': '137 kg (Tipe STD) & 139 kg (Tipe ABS)'},
       ],
       'Kapasitas': [
-        {'Fitur': 'Kapasitas Tangki Bahan Bakar', 'Detail': '4.2 Liter'},
+        {'Fitur': 'Kapasitas Tangki Bahan Bakar', 'Detail': '12 Liter'},
         {
           'Fitur': 'Kapasitas Minyak Pelumas',
-          'Detail': '0.65 Liter (Penggantian Periodik)'
+          'Detail': '1,1 Liter (Penggantian Periodik)'
         },
       ],
       'Kelistrikan': [
         {
           'Fitur': 'Tipe Baterai Atau Aki',
-          'Detail': 'BeAT MF 12V-3Ah (Tipe CBS) MF 12V-5Ah (Tipe CBS-ISS)'
+          'Detail': 'MF Wet 12V-5Ah'
         },
-        {'Fitur': 'Sistem Pengapian', 'Detail': 'Full Transisterized, Baterai'},
-        {'Fitur': 'Tipe Busi', 'Detail': 'NGK MR9C-9N/DENSO U27EPR9-N9'},
+        {'Fitur': 'Sistem Pengapian', 'Detail': 'Full Transistorized'},
+        {'Fitur': 'Tipe Busi', 'Detail': 'NGK MR9C-9N atau ND U27EPR-N9'},
       ]
     },
   ),
   MotorData(
     imageUrls: [
       'https://ik.imagekit.io/zlt25mb52fx/ahmcdn/tr:w-550,f-auto/uploads/product/thumbnail/thumbnail-400x300-ys-3-19092022-074605.png',
-      'https://ik.imagekit.io/zlt25mb52fx/ahmcdn/uploads/product-draft/colors/deluxe-green-3-01022023-085857.jpg',
     ],
     name: 'CBR250RR',
     price: 'Rp 63.456.000',
     specifications: {
       'Mesin': [
-        {'Fitur': 'Tipe Mesin', 'Detail': '4 - Langkah, SOHC, eSP'},
-        {'Fitur': 'Volume Langkah', 'Detail': '109,5CC'},
-        {'Fitur': 'Sistem Suplai Bahan Bakar', 'Detail': 'Injeksi (PGM-FI)'},
-        {'Fitur': 'Diameter X Langkah', 'Detail': '47.0 x 63.1 mm'},
-        {'Fitur': 'Tipe Transmisi', 'Detail': 'Otomatis, V-Matic'},
-        {'Fitur': 'Rasio Kompresi', 'Detail': '10.0 : 1'},
-        {'Fitur': 'Daya Maksimum', 'Detail': '6.6 kW (9.0 PS)/7.500 rpm'},
-        {'Fitur': 'Torsi Maksimum', 'Detail': '9.3 N,m (0.95 kgf.m)/5.500 rpm'},
-        {'Fitur': 'Tipe Starter', 'Detail': 'Elektrik dan Kick Starter'},
+        {'Fitur': 'Tipe Mesin', 'Detail': '4-Langkah, 8-Katup, Parallel Twin Cylinder, DOHC'},
+        {'Fitur': 'Volume Langkah', 'Detail': '249,7 cc'},
+        {'Fitur': 'Sistem Suplai Bahan Bakar', 'Detail': 'PGM-FI dengan Throttle By Wire'},
+        {'Fitur': 'Diameter X Langkah', 'Detail': '62,0 x 41,4 mm'},
+        {'Fitur': 'Tipe Transmisi', 'Detail': 'Manual, 6-Kecepatan'},
+        {'Fitur': 'Pola Perpindahan Gigi', 'Detail': '1 - N - 2 - 3 - 4 - 5 - 6'},
+        {'Fitur': 'Rasio Kompresi', 'Detail': '12,5 : 1 (SP) / 11,5 : 1 (STD)'},
+        {'Fitur': 'Daya Maksimum', 'Detail': '31 kW (42 PS) / 13.000 rpm (SP) / 28,5 kW (38,7 PS) / 12.500 rpm (STD)'},
+        {'Fitur': 'Torsi Maksimum', 'Detail': '25 Nm (2,5 kgf.m) / 11.000 rpm (SP)'},
+        {'Fitur': 'Tipe Starter', 'Detail': 'Elektrik'},
+        {'Fitur': 'Sistem Pendingin', 'Detail': 'Pendingin Cairan dengan Auto Electric Fan'},
         {
           'Fitur': 'Tipe Kopling',
-          'Detail': 'Otomatis, Sentrifugal, Tipe Kering'
+          'Detail': 'Multiple Wet Clutch with Assist/Slipper Clutch'
         },
       ],
       'Rangka & Kaki-kaki': [
         {
           'Fitur': 'Tipe Rangka',
-          'Detail': 'Tulang Punggung eSAF (enhance Smart Architecture Frame)'
+          'Detail': 'Truss Frame'
         },
-        {'Fitur': 'Tipe Suspensi Depan', 'Detail': 'Teleskopik'},
+        {'Fitur': 'Tipe Suspensi Depan', 'Detail': 'Showa 37mm Inverted Telescopic (SFF-BP)'},
         {
           'Fitur': 'Tipe Suspensi Belakang',
-          'Detail': 'Lengan Ayun dengan Peredam Kejut Tunggal'
+          'Detail': 'Aluminum Swing Arm dengan 5-Step Adjustable Mono Suspension (Pro-Link)'
         },
-        {'Fitur': 'Ukuran Ban Depan', 'Detail': '80/90 14 M/C Tubeless'},
-        {'Fitur': 'Ukuran Ban Belakang', 'Detail': '90/90 14 M/C Tubeless'},
+        {'Fitur': 'Ukuran Ban Depan', 'Detail': '110/70 - 17 54S Tubeless'},
+        {'Fitur': 'Ukuran Ban Belakang', 'Detail': '140/70 - 17 66S Tubeless'},
         {
           'Fitur': 'Rem Depan',
-          'Detail': 'Cakram Hidrolik dengan Piston Tunggal'
+          'Detail': 'Hydraulic Disc 310 mm Dual Piston (ABS pada tipe ABS)'
         },
-        {'Fitur': 'Rem Belakang', 'Detail': 'Tromol'},
-        {'Fitur': 'Sistem Pengereman', 'Detail': 'Combi Brake System'},
+        {'Fitur': 'Rem Belakang', 'Detail': 'Hydraulic Disc 240 mm Single Piston (ABS pada tipe ABS)'},
       ],
       'Dimensi & Berat': [
         {
           'Fitur': 'Panjang X Lebar X Tinggi',
-          'Detail': '1.877 x 669 x 1.074 mm (BeAT)'
+          'Detail': '2.061 x 724 x 1.114 mm'
         },
-        {'Fitur': 'Tinggi Tempat Duduk', 'Detail': '740 mm'},
-        {'Fitur': 'Jarak Sumbu Roda', 'Detail': '1.256 mm'},
-        {'Fitur': 'Jarak Terendah Ke Tanah', 'Detail': '147 mm'},
-        {'Fitur': 'Curb Weight', 'Detail': '89 Kg'},
+        {'Fitur': 'Tinggi Tempat Duduk', 'Detail': '790 mm'},
+        {'Fitur': 'Jarak Sumbu Roda', 'Detail': '1.389 mm'},
+        {'Fitur': 'Jarak Terendah Ke Tanah', 'Detail': '148 mm'},
+        {'Fitur': 'Curb Weight', 'Detail': '166 kg (STD) & 168 kg (SP / SP QS)'},
       ],
       'Kapasitas': [
-        {'Fitur': 'Kapasitas Tangki Bahan Bakar', 'Detail': '4.2 Liter'},
+        {'Fitur': 'Kapasitas Tangki Bahan Bakar', 'Detail': '14,5 Liter'},
         {
           'Fitur': 'Kapasitas Minyak Pelumas',
-          'Detail': '0.65 Liter (Penggantian Periodik)'
+          'Detail': '1,9 Liter (Penggantian Periodik)'
         },
       ],
       'Kelistrikan': [
         {
           'Fitur': 'Tipe Baterai Atau Aki',
-          'Detail': 'BeAT MF 12V-3Ah (Tipe CBS) MF 12V-5Ah (Tipe CBS-ISS)'
+          'Detail': 'MF 12V-7Ah'
         },
-        {'Fitur': 'Sistem Pengapian', 'Detail': 'Full Transisterized, Baterai'},
-        {'Fitur': 'Tipe Busi', 'Detail': 'NGK MR9C-9N/DENSO U27EPR9-N9'},
+        {'Fitur': 'Sistem Pengapian', 'Detail': 'Full Transistorized'},
+        {'Fitur': 'Tipe Busi', 'Detail': 'NGK SILMAR8C-9 (Iridium)'},
       ]
     },
   ),
   MotorData(
     imageUrls: [
       'https://ik.imagekit.io/zlt25mb52fx/ahmcdn/tr:w-550,f-auto/uploads/product/thumbnail/thumbnail-motor-400x300-copy-2-16022023-110718.png',
-      'https://ik.imagekit.io/zlt25mb52fx/ahmcdn/uploads/product-draft/colors/deluxe-green-3-01022023-085857.jpg',
     ],
     name: 'CRF250L',
     price: 'Rp 79.900.000',
     specifications: {
       'Mesin': [
-        {'Fitur': 'Tipe Mesin', 'Detail': '4 - Langkah, SOHC, eSP'},
-        {'Fitur': 'Volume Langkah', 'Detail': '109,5CC'},
-        {'Fitur': 'Sistem Suplai Bahan Bakar', 'Detail': 'Injeksi (PGM-FI)'},
-        {'Fitur': 'Diameter X Langkah', 'Detail': '47.0 x 63.1 mm'},
-        {'Fitur': 'Tipe Transmisi', 'Detail': 'Otomatis, V-Matic'},
-        {'Fitur': 'Rasio Kompresi', 'Detail': '10.0 : 1'},
-        {'Fitur': 'Daya Maksimum', 'Detail': '6.6 kW (9.0 PS)/7.500 rpm'},
-        {'Fitur': 'Torsi Maksimum', 'Detail': '9.3 N,m (0.95 kgf.m)/5.500 rpm'},
-        {'Fitur': 'Tipe Starter', 'Detail': 'Elektrik dan Kick Starter'},
+        {'Fitur': 'Tipe Mesin', 'Detail': '4-Langkah, DOHC 4-Katup, Silinder Tunggal'},
+        {'Fitur': 'Volume Langkah', 'Detail': '249,6 cc'},
+        {'Fitur': 'Sistem Suplai Bahan Bakar', 'Detail': 'PGM-FI (Programmed Fuel Injection)'},
+        {'Fitur': 'Diameter X Langkah', 'Detail': '76,0 x 55,0 mm'},
+        {'Fitur': 'Tipe Transmisi', 'Detail': 'Manual, 6-Kecepatan'},
+        {'Fitur': 'Pola Perpindahan Gigi', 'Detail': '1 - N - 2 - 3 - 4 - 5 - 6'},
+        {'Fitur': 'Rasio Kompresi', 'Detail': '10,7 : 1'},
+        {'Fitur': 'Daya Maksimum', 'Detail': '18,9 kW (25,7 PS) / 8.500 rpm'},
+        {'Fitur': 'Torsi Maksimum', 'Detail': '23,1 Nm / 6.500 rpm'},
+        {'Fitur': 'Tipe Starter', 'Detail': 'Elektrik'},
+        {'Fitur': 'Sistem Pendingin', 'Detail': 'Pendingin Cairan (Liquid Cooled)'},
         {
           'Fitur': 'Tipe Kopling',
-          'Detail': 'Otomatis, Sentrifugal, Tipe Kering'
+          'Detail': 'Wet Multiplate with Assist/Slipper Clutch'
         },
       ],
       'Rangka & Kaki-kaki': [
         {
           'Fitur': 'Tipe Rangka',
-          'Detail': 'Tulang Punggung eSAF (enhance Smart Architecture Frame)'
+          'Detail': 'Semi Double Cradle Steel'
         },
-        {'Fitur': 'Tipe Suspensi Depan', 'Detail': 'Teleskopik'},
+        {'Fitur': 'Tipe Suspensi Depan', 'Detail': 'Showa 43mm Inverted Telescopic (260 mm stroke)'},
         {
           'Fitur': 'Tipe Suspensi Belakang',
-          'Detail': 'Lengan Ayun dengan Peredam Kejut Tunggal'
+          'Detail': 'Aluminum Swing Arm dengan Suspensi Tunggal Pro-Link (260 mm travel)'
         },
-        {'Fitur': 'Ukuran Ban Depan', 'Detail': '80/90 14 M/C Tubeless'},
-        {'Fitur': 'Ukuran Ban Belakang', 'Detail': '90/90 14 M/C Tubeless'},
+        {'Fitur': 'Ukuran Ban Depan', 'Detail': '80/100-21M/C 51P (dengan ban dalam)'},
+        {'Fitur': 'Ukuran Ban Belakang', 'Detail': '120/80-18M/C 62P (dengan ban dalam)'},
         {
           'Fitur': 'Rem Depan',
-          'Detail': 'Cakram Hidrolik dengan Piston Tunggal'
+          'Detail': 'Cakram Hidrolik Wavy 256 mm Piston Ganda'
         },
-        {'Fitur': 'Rem Belakang', 'Detail': 'Tromol'},
-        {'Fitur': 'Sistem Pengereman', 'Detail': 'Combi Brake System'},
+        {'Fitur': 'Rem Belakang', 'Detail': 'Cakram Hidrolik Wavy 220 mm Piston Tunggal'},
       ],
       'Dimensi & Berat': [
         {
           'Fitur': 'Panjang X Lebar X Tinggi',
-          'Detail': '1.877 x 669 x 1.074 mm (BeAT)'
+          'Detail': '2.229 x 903 x 1.203 mm'
         },
-        {'Fitur': 'Tinggi Tempat Duduk', 'Detail': '740 mm'},
-        {'Fitur': 'Jarak Sumbu Roda', 'Detail': '1.256 mm'},
-        {'Fitur': 'Jarak Terendah Ke Tanah', 'Detail': '147 mm'},
-        {'Fitur': 'Curb Weight', 'Detail': '89 Kg'},
+        {'Fitur': 'Tinggi Tempat Duduk', 'Detail': '893 mm'},
+        {'Fitur': 'Jarak Sumbu Roda', 'Detail': '1.453 mm'},
+        {'Fitur': 'Jarak Terendah Ke Tanah', 'Detail': '277 mm'},
+        {'Fitur': 'Curb Weight', 'Detail': '140 kg'},
       ],
       'Kapasitas': [
-        {'Fitur': 'Kapasitas Tangki Bahan Bakar', 'Detail': '4.2 Liter'},
+        {'Fitur': 'Kapasitas Tangki Bahan Bakar', 'Detail': '7,8 Liter'},
         {
           'Fitur': 'Kapasitas Minyak Pelumas',
-          'Detail': '0.65 Liter (Penggantian Periodik)'
+          'Detail': '1,35 Liter (Penggantian Periodik)'
         },
       ],
       'Kelistrikan': [
         {
           'Fitur': 'Tipe Baterai Atau Aki',
-          'Detail': 'BeAT MF 12V-3Ah (Tipe CBS) MF 12V-5Ah (Tipe CBS-ISS)'
+          'Detail': 'MF 12V-6Ah (YTZ7S)'
         },
-        {'Fitur': 'Sistem Pengapian', 'Detail': 'Full Transisterized, Baterai'},
-        {'Fitur': 'Tipe Busi', 'Detail': 'NGK MR9C-9N/DENSO U27EPR9-N9'},
+        {'Fitur': 'Sistem Pengapian', 'Detail': 'Full Transistorized'},
+        {'Fitur': 'Tipe Busi', 'Detail': 'NGK SIMR8A9'},
       ]
     },
   ),
   MotorData(
     imageUrls: [
       'https://ik.imagekit.io/zlt25mb52fx/ahmcdn/tr:w-550,f-auto/uploads/product/thumbnail/honda-st125-dax-9-08082022-113917.png',
-      'https://ik.imagekit.io/zlt25mb52fx/ahmcdn/uploads/product-draft/colors/deluxe-green-3-01022023-085857.jpg',
     ],
     name: 'ST125 Dax',
     price: 'Rp 82.030.000',
     specifications: {
       'Mesin': [
-        {'Fitur': 'Tipe Mesin', 'Detail': '4 - Langkah, SOHC, eSP'},
-        {'Fitur': 'Volume Langkah', 'Detail': '109,5CC'},
-        {'Fitur': 'Sistem Suplai Bahan Bakar', 'Detail': 'Injeksi (PGM-FI)'},
-        {'Fitur': 'Diameter X Langkah', 'Detail': '47.0 x 63.1 mm'},
-        {'Fitur': 'Tipe Transmisi', 'Detail': 'Otomatis, V-Matic'},
-        {'Fitur': 'Rasio Kompresi', 'Detail': '10.0 : 1'},
-        {'Fitur': 'Daya Maksimum', 'Detail': '6.6 kW (9.0 PS)/7.500 rpm'},
-        {'Fitur': 'Torsi Maksimum', 'Detail': '9.3 N,m (0.95 kgf.m)/5.500 rpm'},
-        {'Fitur': 'Tipe Starter', 'Detail': 'Elektrik dan Kick Starter'},
+        {'Fitur': 'Tipe Mesin', 'Detail': '4-Langkah, SOHC 2-Katup, Silinder Tunggal'},
+        {'Fitur': 'Volume Langkah', 'Detail': '124 cc'},
+        {'Fitur': 'Sistem Suplai Bahan Bakar', 'Detail': 'PGM-FI (Programmed Fuel Injection)'},
+        {'Fitur': 'Diameter X Langkah', 'Detail': '50,0 x 63,1 mm'},
+        {'Fitur': 'Tipe Transmisi', 'Detail': 'Semi-Otomatis, 4-Kecepatan'},
+        {'Fitur': 'Pola Perpindahan Gigi', 'Detail': 'N - 1 - 2 - 3 - 4'},
+        {'Fitur': 'Rasio Kompresi', 'Detail': '10,0 : 1'},
+        {'Fitur': 'Daya Maksimum', 'Detail': '6,6 kW (9,0 PS) / 7.000 rpm'},
+        {'Fitur': 'Torsi Maksimum', 'Detail': '10,4 Nm / 5.000 rpm'},
+        {'Fitur': 'Tipe Starter', 'Detail': 'Elektrik'},
+        {'Fitur': 'Sistem Pendingin', 'Detail': 'Pendingin Udara'},
         {
           'Fitur': 'Tipe Kopling',
-          'Detail': 'Otomatis, Sentrifugal, Tipe Kering'
+          'Detail': 'Otomatis, Sentrifugal, Tipe Basah (Centrifugal Wet Clutch)'
         },
       ],
       'Rangka & Kaki-kaki': [
         {
           'Fitur': 'Tipe Rangka',
-          'Detail': 'Tulang Punggung eSAF (enhance Smart Architecture Frame)'
+          'Detail': 'Back Bone Steel (T-Shape Pressed Steel)'
         },
-        {'Fitur': 'Tipe Suspensi Depan', 'Detail': 'Teleskopik'},
+        {'Fitur': 'Tipe Suspensi Depan', 'Detail': 'Inverted Telescopic 31 mm'},
         {
           'Fitur': 'Tipe Suspensi Belakang',
-          'Detail': 'Lengan Ayun dengan Peredam Kejut Tunggal'
+          'Detail': 'Twin Rear Suspension'
         },
-        {'Fitur': 'Ukuran Ban Depan', 'Detail': '80/90 14 M/C Tubeless'},
-        {'Fitur': 'Ukuran Ban Belakang', 'Detail': '90/90 14 M/C Tubeless'},
+        {'Fitur': 'Ukuran Ban Depan', 'Detail': '120/70-12 51L Tubeless'},
+        {'Fitur': 'Ukuran Ban Belakang', 'Detail': '130/70-12 56L Tubeless'},
         {
           'Fitur': 'Rem Depan',
-          'Detail': 'Cakram Hidrolik dengan Piston Tunggal'
+          'Detail': 'Cakram Hidrolik 220 mm dengan Single Channel ABS (IMU)'
         },
-        {'Fitur': 'Rem Belakang', 'Detail': 'Tromol'},
-        {'Fitur': 'Sistem Pengereman', 'Detail': 'Combi Brake System'},
+        {'Fitur': 'Rem Belakang', 'Detail': 'Cakram Hidrolik 190 mm'},
       ],
       'Dimensi & Berat': [
         {
           'Fitur': 'Panjang X Lebar X Tinggi',
-          'Detail': '1.877 x 669 x 1.074 mm (BeAT)'
+          'Detail': '1.761 x 762 x 1.019 mm'
         },
-        {'Fitur': 'Tinggi Tempat Duduk', 'Detail': '740 mm'},
-        {'Fitur': 'Jarak Sumbu Roda', 'Detail': '1.256 mm'},
-        {'Fitur': 'Jarak Terendah Ke Tanah', 'Detail': '147 mm'},
-        {'Fitur': 'Curb Weight', 'Detail': '89 Kg'},
+        {'Fitur': 'Tinggi Tempat Duduk', 'Detail': '778 mm'},
+        {'Fitur': 'Jarak Sumbu Roda', 'Detail': '1.198 mm'},
+        {'Fitur': 'Jarak Terendah Ke Tanah', 'Detail': '178 mm'},
+        {'Fitur': 'Curb Weight', 'Detail': '107 kg'},
       ],
       'Kapasitas': [
-        {'Fitur': 'Kapasitas Tangki Bahan Bakar', 'Detail': '4.2 Liter'},
+        {'Fitur': 'Kapasitas Tangki Bahan Bakar', 'Detail': '3,8 Liter'},
         {
           'Fitur': 'Kapasitas Minyak Pelumas',
-          'Detail': '0.65 Liter (Penggantian Periodik)'
+          'Detail': '0,8 Liter (Penggantian Periodik)'
         },
       ],
       'Kelistrikan': [
         {
           'Fitur': 'Tipe Baterai Atau Aki',
-          'Detail': 'BeAT MF 12V-3Ah (Tipe CBS) MF 12V-5Ah (Tipe CBS-ISS)'
+          'Detail': 'MF 12V-3Ah (YTZ4V)'
         },
-        {'Fitur': 'Sistem Pengapian', 'Detail': 'Full Transisterized, Baterai'},
-        {'Fitur': 'Tipe Busi', 'Detail': 'NGK MR9C-9N/DENSO U27EPR9-N9'},
+        {'Fitur': 'Sistem Pengapian', 'Detail': 'Full Transistorized'},
+        {'Fitur': 'Tipe Busi', 'Detail': 'NGK CPR7EA-9S'},
       ]
     },
   ),
   MotorData(
     imageUrls: [
       'https://ik.imagekit.io/zlt25mb52fx/ahmcdn/tr:w-550,f-auto/uploads/product/thumbnail/product-thumbnail-13-25102022-081932.png',
-      'https://ik.imagekit.io/zlt25mb52fx/ahmcdn/uploads/product-draft/colors/deluxe-green-3-01022023-085857.jpg',
     ],
     name: 'Monkey',
     price: 'Rp 82.970.000',
     specifications: {
       'Mesin': [
-        {'Fitur': 'Tipe Mesin', 'Detail': '4 - Langkah, SOHC, eSP'},
-        {'Fitur': 'Volume Langkah', 'Detail': '109,5CC'},
-        {'Fitur': 'Sistem Suplai Bahan Bakar', 'Detail': 'Injeksi (PGM-FI)'},
-        {'Fitur': 'Diameter X Langkah', 'Detail': '47.0 x 63.1 mm'},
-        {'Fitur': 'Tipe Transmisi', 'Detail': 'Otomatis, V-Matic'},
-        {'Fitur': 'Rasio Kompresi', 'Detail': '10.0 : 1'},
-        {'Fitur': 'Daya Maksimum', 'Detail': '6.6 kW (9.0 PS)/7.500 rpm'},
-        {'Fitur': 'Torsi Maksimum', 'Detail': '9.3 N,m (0.95 kgf.m)/5.500 rpm'},
-        {'Fitur': 'Tipe Starter', 'Detail': 'Elektrik dan Kick Starter'},
+        {'Fitur': 'Tipe Mesin', 'Detail': '4-Langkah, SOHC 2-Katup, Silinder Tunggal'},
+        {'Fitur': 'Volume Langkah', 'Detail': '124 cc'},
+        {'Fitur': 'Sistem Suplai Bahan Bakar', 'Detail': 'PGM-FI (Programmed Fuel Injection)'},
+        {'Fitur': 'Diameter X Langkah', 'Detail': '50,0 x 63,1 mm'},
+        {'Fitur': 'Tipe Transmisi', 'Detail': 'Manual, 5-Kecepatan'},
+        {'Fitur': 'Pola Perpindahan Gigi', 'Detail': '1 - N - 2 - 3 - 4 - 5'},
+        {'Fitur': 'Rasio Kompresi', 'Detail': '10,0 : 1'},
+        {'Fitur': 'Daya Maksimum', 'Detail': '6,9 kW (9,4 PS) / 6.750 rpm'},
+        {'Fitur': 'Torsi Maksimum', 'Detail': '11 Nm / 5.500 rpm'},
+        {'Fitur': 'Tipe Starter', 'Detail': 'Elektrik'},
+        {'Fitur': 'Sistem Pendingin', 'Detail': 'Pendingin Udara'},
         {
           'Fitur': 'Tipe Kopling',
-          'Detail': 'Otomatis, Sentrifugal, Tipe Kering'
+          'Detail': 'Manual, Multiplate Wet Clutch'
         },
       ],
       'Rangka & Kaki-kaki': [
         {
           'Fitur': 'Tipe Rangka',
-          'Detail': 'Tulang Punggung eSAF (enhance Smart Architecture Frame)'
+          'Detail': 'Back Bone Steel'
         },
-        {'Fitur': 'Tipe Suspensi Depan', 'Detail': 'Teleskopik'},
+        {'Fitur': 'Tipe Suspensi Depan', 'Detail': 'Inverted Telescopic 31 mm'},
         {
           'Fitur': 'Tipe Suspensi Belakang',
-          'Detail': 'Lengan Ayun dengan Peredam Kejut Tunggal'
+          'Detail': 'Twin Rear Suspension'
         },
-        {'Fitur': 'Ukuran Ban Depan', 'Detail': '80/90 14 M/C Tubeless'},
-        {'Fitur': 'Ukuran Ban Belakang', 'Detail': '90/90 14 M/C Tubeless'},
+        {'Fitur': 'Ukuran Ban Depan', 'Detail': '120/80-12 65J Tubeless'},
+        {'Fitur': 'Ukuran Ban Belakang', 'Detail': '130/80-12 69J Tubeless'},
         {
           'Fitur': 'Rem Depan',
-          'Detail': 'Cakram Hidrolik dengan Piston Tunggal'
+          'Detail': 'Cakram Hidrolik 220 mm dengan Single Channel ABS (IMU)'
         },
-        {'Fitur': 'Rem Belakang', 'Detail': 'Tromol'},
-        {'Fitur': 'Sistem Pengereman', 'Detail': 'Combi Brake System'},
+        {'Fitur': 'Rem Belakang', 'Detail': 'Cakram Hidrolik 190 mm'},
       ],
       'Dimensi & Berat': [
         {
           'Fitur': 'Panjang X Lebar X Tinggi',
-          'Detail': '1.877 x 669 x 1.074 mm (BeAT)'
+          'Detail': '1.710 x 755 x 1.030 mm'
         },
-        {'Fitur': 'Tinggi Tempat Duduk', 'Detail': '740 mm'},
-        {'Fitur': 'Jarak Sumbu Roda', 'Detail': '1.256 mm'},
-        {'Fitur': 'Jarak Terendah Ke Tanah', 'Detail': '147 mm'},
-        {'Fitur': 'Curb Weight', 'Detail': '89 Kg'},
+        {'Fitur': 'Tinggi Tempat Duduk', 'Detail': '775 mm'},
+        {'Fitur': 'Jarak Sumbu Roda', 'Detail': '1.145 mm'},
+        {'Fitur': 'Jarak Terendah Ke Tanah', 'Detail': '175 mm'},
+        {'Fitur': 'Curb Weight', 'Detail': '104 kg'},
       ],
       'Kapasitas': [
-        {'Fitur': 'Kapasitas Tangki Bahan Bakar', 'Detail': '4.2 Liter'},
+        {'Fitur': 'Kapasitas Tangki Bahan Bakar', 'Detail': '5,6 Liter'},
         {
           'Fitur': 'Kapasitas Minyak Pelumas',
-          'Detail': '0.65 Liter (Penggantian Periodik)'
+          'Detail': '0,9 Liter (Penggantian Periodik)'
         },
       ],
       'Kelistrikan': [
         {
           'Fitur': 'Tipe Baterai Atau Aki',
-          'Detail': 'BeAT MF 12V-3Ah (Tipe CBS) MF 12V-5Ah (Tipe CBS-ISS)'
+          'Detail': 'MF 12V-3Ah (YTZ4V)'
         },
-        {'Fitur': 'Sistem Pengapian', 'Detail': 'Full Transisterized, Baterai'},
-        {'Fitur': 'Tipe Busi', 'Detail': 'NGK MR9C-9N/DENSO U27EPR9-N9'},
+        {'Fitur': 'Sistem Pengapian', 'Detail': 'Full Transistorized'},
+        {'Fitur': 'Tipe Busi', 'Detail': 'NGK CPR7EA-9S'},
       ]
     },
   ),
   MotorData(
     imageUrls: [
       'https://ik.imagekit.io/zlt25mb52fx/ahmcdn/tr:w-550,f-auto/uploads/product/thumbnail/thumbnail-crf250rally-upload-4-06082021-090511.png',
-      'https://ik.imagekit.io/zlt25mb52fx/ahmcdn/uploads/product-draft/colors/deluxe-green-3-01022023-085857.jpg',
     ],
     name: 'CRF250 RALLY',
     price: 'Rp 92.930.000',
     specifications: {
       'Mesin': [
-        {'Fitur': 'Tipe Mesin', 'Detail': '4 - Langkah, SOHC, eSP'},
-        {'Fitur': 'Volume Langkah', 'Detail': '109,5CC'},
-        {'Fitur': 'Sistem Suplai Bahan Bakar', 'Detail': 'Injeksi (PGM-FI)'},
-        {'Fitur': 'Diameter X Langkah', 'Detail': '47.0 x 63.1 mm'},
-        {'Fitur': 'Tipe Transmisi', 'Detail': 'Otomatis, V-Matic'},
-        {'Fitur': 'Rasio Kompresi', 'Detail': '10.0 : 1'},
-        {'Fitur': 'Daya Maksimum', 'Detail': '6.6 kW (9.0 PS)/7.500 rpm'},
-        {'Fitur': 'Torsi Maksimum', 'Detail': '9.3 N,m (0.95 kgf.m)/5.500 rpm'},
-        {'Fitur': 'Tipe Starter', 'Detail': 'Elektrik dan Kick Starter'},
+        {'Fitur': 'Tipe Mesin', 'Detail': '4-Langkah, DOHC 4-Katup, Silinder Tunggal'},
+        {'Fitur': 'Volume Langkah', 'Detail': '249,6 cc'},
+        {'Fitur': 'Sistem Suplai Bahan Bakar', 'Detail': 'PGM-FI (Programmed Fuel Injection)'},
+        {'Fitur': 'Diameter X Langkah', 'Detail': '76,0 x 55,0 mm'},
+        {'Fitur': 'Tipe Transmisi', 'Detail': 'Manual, 6-Kecepatan'},
+        {'Fitur': 'Pola Perpindahan Gigi', 'Detail': '1 - N - 2 - 3 - 4 - 5 - 6'},
+        {'Fitur': 'Rasio Kompresi', 'Detail': '10,7 : 1'},
+        {'Fitur': 'Daya Maksimum', 'Detail': '18,9 kW (25,7 PS) / 8.500 rpm'},
+        {'Fitur': 'Torsi Maksimum', 'Detail': '23,1 Nm / 6.500 rpm'},
+        {'Fitur': 'Tipe Starter', 'Detail': 'Elektrik'},
+        {'Fitur': 'Sistem Pendingin', 'Detail': 'Pendingin Cairan (Liquid Cooled)'},
         {
           'Fitur': 'Tipe Kopling',
-          'Detail': 'Otomatis, Sentrifugal, Tipe Kering'
+          'Detail': 'Wet Multiplate with Assist/Slipper Clutch'
         },
       ],
       'Rangka & Kaki-kaki': [
         {
           'Fitur': 'Tipe Rangka',
-          'Detail': 'Tulang Punggung eSAF (enhance Smart Architecture Frame)'
+          'Detail': 'Semi Double Cradle Steel'
         },
-        {'Fitur': 'Tipe Suspensi Depan', 'Detail': 'Teleskopik'},
+        {'Fitur': 'Tipe Suspensi Depan', 'Detail': 'Showa 43mm Inverted Telescopic (260 mm stroke)'},
         {
           'Fitur': 'Tipe Suspensi Belakang',
-          'Detail': 'Lengan Ayun dengan Peredam Kejut Tunggal'
+          'Detail': 'Aluminum Swing Arm dengan Suspensi Tunggal Pro-Link (260 mm travel)'
         },
-        {'Fitur': 'Ukuran Ban Depan', 'Detail': '80/90 14 M/C Tubeless'},
-        {'Fitur': 'Ukuran Ban Belakang', 'Detail': '90/90 14 M/C Tubeless'},
+        {'Fitur': 'Ukuran Ban Depan', 'Detail': '80/100-21M/C 51P (dengan ban dalam)'},
+        {'Fitur': 'Ukuran Ban Belakang', 'Detail': '120/80-18M/C 62P (dengan ban dalam)'},
         {
           'Fitur': 'Rem Depan',
-          'Detail': 'Cakram Hidrolik dengan Piston Tunggal'
+          'Detail': 'Cakram Hidrolik Wavy Floating 296 mm Piston Ganda'
         },
-        {'Fitur': 'Rem Belakang', 'Detail': 'Tromol'},
-        {'Fitur': 'Sistem Pengereman', 'Detail': 'Combi Brake System'},
+        {'Fitur': 'Rem Belakang', 'Detail': 'Cakram Hidrolik Wavy 220 mm Piston Tunggal'},
       ],
       'Dimensi & Berat': [
         {
           'Fitur': 'Panjang X Lebar X Tinggi',
-          'Detail': '1.877 x 669 x 1.074 mm (BeAT)'
+          'Detail': '2.230 x 920 x 1.415 mm'
         },
-        {'Fitur': 'Tinggi Tempat Duduk', 'Detail': '740 mm'},
-        {'Fitur': 'Jarak Sumbu Roda', 'Detail': '1.256 mm'},
-        {'Fitur': 'Jarak Terendah Ke Tanah', 'Detail': '147 mm'},
-        {'Fitur': 'Curb Weight', 'Detail': '89 Kg'},
+        {'Fitur': 'Tinggi Tempat Duduk', 'Detail': '885 mm'},
+        {'Fitur': 'Jarak Sumbu Roda', 'Detail': '1.455 mm'},
+        {'Fitur': 'Jarak Terendah Ke Tanah', 'Detail': '275 mm'},
+        {'Fitur': 'Curb Weight', 'Detail': '152 kg'},
       ],
       'Kapasitas': [
-        {'Fitur': 'Kapasitas Tangki Bahan Bakar', 'Detail': '4.2 Liter'},
+        {'Fitur': 'Kapasitas Tangki Bahan Bakar', 'Detail': '12,8 Liter'},
         {
           'Fitur': 'Kapasitas Minyak Pelumas',
-          'Detail': '0.65 Liter (Penggantian Periodik)'
+          'Detail': '1,35 Liter (Penggantian Periodik)'
         },
       ],
       'Kelistrikan': [
         {
           'Fitur': 'Tipe Baterai Atau Aki',
-          'Detail': 'BeAT MF 12V-3Ah (Tipe CBS) MF 12V-5Ah (Tipe CBS-ISS)'
+          'Detail': 'MF 12V-6Ah (YTZ7S)'
         },
-        {'Fitur': 'Sistem Pengapian', 'Detail': 'Full Transisterized, Baterai'},
-        {'Fitur': 'Tipe Busi', 'Detail': 'NGK MR9C-9N/DENSO U27EPR9-N9'},
+        {'Fitur': 'Sistem Pengapian', 'Detail': 'Full Transistorized'},
+        {'Fitur': 'Tipe Busi', 'Detail': 'NGK SIMR8A9'},
       ]
     },
   ),
@@ -1441,345 +1440,345 @@ final List<MotorData> cubData = [
   MotorData(
     imageUrls: [
       'https://ik.imagekit.io/zlt25mb52fx/ahmcdn/tr:w-550,f-auto/uploads/product/thumbnail/thmbnail-product-2-24012022-110536.png',
-      'https://ik.imagekit.io/zlt25mb52fx/ahmcdn/uploads/product-draft/colors/deluxe-green-3-01022023-085857.jpg',
     ],
     name: 'Revo',
     price: 'Rp 16.020.000',
     specifications: {
       'Mesin': [
-        {'Fitur': 'Tipe Mesin', 'Detail': '4 - Langkah, SOHC, eSP'},
-        {'Fitur': 'Volume Langkah', 'Detail': '109,5CC'},
-        {'Fitur': 'Sistem Suplai Bahan Bakar', 'Detail': 'Injeksi (PGM-FI)'},
-        {'Fitur': 'Diameter X Langkah', 'Detail': '47.0 x 63.1 mm'},
-        {'Fitur': 'Tipe Transmisi', 'Detail': 'Otomatis, V-Matic'},
-        {'Fitur': 'Rasio Kompresi', 'Detail': '10.0 : 1'},
-        {'Fitur': 'Daya Maksimum', 'Detail': '6.6 kW (9.0 PS)/7.500 rpm'},
-        {'Fitur': 'Torsi Maksimum', 'Detail': '9.3 N,m (0.95 kgf.m)/5.500 rpm'},
+        {'Fitur': 'Tipe Mesin', 'Detail': '4-Langkah, SOHC, Silinder Tunggal'},
+        {'Fitur': 'Volume Langkah', 'Detail': '109,17 cc'},
+        {'Fitur': 'Sistem Suplai Bahan Bakar', 'Detail': 'PGM-FI (Programmed Fuel Injection)'},
+        {'Fitur': 'Diameter X Langkah', 'Detail': '50,0 x 55,6 mm'},
+        {'Fitur': 'Tipe Transmisi', 'Detail': 'Manual, 4-Kecepatan'},
+        {'Fitur': 'Pola Perpindahan Gigi', 'Detail': 'N - 1 - 2 - 3 - 4 - N (Rotary)'},
+        {'Fitur': 'Rasio Kompresi', 'Detail': '9,3 : 1'},
+        {'Fitur': 'Daya Maksimum', 'Detail': '6,56 kW (8,91 PS) / 7.500 rpm'},
+        {'Fitur': 'Torsi Maksimum', 'Detail': '8,76 Nm (0,86 kgf.m) / 6.000 rpm'},
         {'Fitur': 'Tipe Starter', 'Detail': 'Elektrik dan Kick Starter'},
+        {'Fitur': 'Sistem Pendingin', 'Detail': 'Pendingin Udara'},
         {
           'Fitur': 'Tipe Kopling',
-          'Detail': 'Otomatis, Sentrifugal, Tipe Kering'
+          'Detail': 'Multiplate Wet Clutch with Diaphragm Spring'
         },
       ],
       'Rangka & Kaki-kaki': [
         {
           'Fitur': 'Tipe Rangka',
-          'Detail': 'Tulang Punggung eSAF (enhance Smart Architecture Frame)'
+          'Detail': 'Tulang Punggung (Backbone)'
         },
         {'Fitur': 'Tipe Suspensi Depan', 'Detail': 'Teleskopik'},
         {
           'Fitur': 'Tipe Suspensi Belakang',
-          'Detail': 'Lengan Ayun dengan Peredam Kejut Tunggal'
+          'Detail': 'Lengan Ayun dengan Suspensi Ganda'
         },
-        {'Fitur': 'Ukuran Ban Depan', 'Detail': '80/90 14 M/C Tubeless'},
-        {'Fitur': 'Ukuran Ban Belakang', 'Detail': '90/90 14 M/C Tubeless'},
+        {'Fitur': 'Ukuran Ban Depan', 'Detail': '70/90 - 17 M/C 38P'},
+        {'Fitur': 'Ukuran Ban Belakang', 'Detail': '80/90 - 17 M/C 44P'},
         {
           'Fitur': 'Rem Depan',
           'Detail': 'Cakram Hidrolik dengan Piston Tunggal'
         },
         {'Fitur': 'Rem Belakang', 'Detail': 'Tromol'},
-        {'Fitur': 'Sistem Pengereman', 'Detail': 'Combi Brake System'},
       ],
       'Dimensi & Berat': [
         {
           'Fitur': 'Panjang X Lebar X Tinggi',
-          'Detail': '1.877 x 669 x 1.074 mm (BeAT)'
+          'Detail': '1.919 x 709 x 1.080 mm'
         },
-        {'Fitur': 'Tinggi Tempat Duduk', 'Detail': '740 mm'},
-        {'Fitur': 'Jarak Sumbu Roda', 'Detail': '1.256 mm'},
-        {'Fitur': 'Jarak Terendah Ke Tanah', 'Detail': '147 mm'},
-        {'Fitur': 'Curb Weight', 'Detail': '89 Kg'},
+        {'Fitur': 'Tinggi Tempat Duduk', 'Detail': '769 mm'},
+        {'Fitur': 'Jarak Sumbu Roda', 'Detail': '1.227 mm'},
+        {'Fitur': 'Jarak Terendah Ke Tanah', 'Detail': '135 mm'},
+        {'Fitur': 'Curb Weight', 'Detail': '97,5 kg'},
       ],
       'Kapasitas': [
-        {'Fitur': 'Kapasitas Tangki Bahan Bakar', 'Detail': '4.2 Liter'},
+        {'Fitur': 'Kapasitas Tangki Bahan Bakar', 'Detail': '4,0 Liter'},
         {
           'Fitur': 'Kapasitas Minyak Pelumas',
-          'Detail': '0.65 Liter (Penggantian Periodik)'
+          'Detail': '0,8 Liter (Penggantian Periodik)'
         },
       ],
       'Kelistrikan': [
         {
           'Fitur': 'Tipe Baterai Atau Aki',
-          'Detail': 'BeAT MF 12V-3Ah (Tipe CBS) MF 12V-5Ah (Tipe CBS-ISS)'
+          'Detail': 'MF 12V-3Ah'
         },
-        {'Fitur': 'Sistem Pengapian', 'Detail': 'Full Transisterized, Baterai'},
-        {'Fitur': 'Tipe Busi', 'Detail': 'NGK MR9C-9N/DENSO U27EPR9-N9'},
+        {'Fitur': 'Sistem Pengapian', 'Detail': 'Full Transistorized'},
+        {'Fitur': 'Tipe Busi', 'Detail': 'NGK CPR6EA-9S atau ND U20EPR9S'},
       ]
     },
   ),
   MotorData(
     imageUrls: [
       'https://ik.imagekit.io/zlt25mb52fx/ahmcdn/tr:w-550,f-auto/uploads/product/thumbnail/thumbnail-new-supra-x-5-04032022-102907.png',
-      'https://ik.imagekit.io/zlt25mb52fx/ahmcdn/uploads/product-draft/colors/deluxe-green-3-01022023-085857.jpg',
     ],
     name: 'Supra X 125 FI',
     price: 'Rp 19.100.000',
     specifications: {
       'Mesin': [
-        {'Fitur': 'Tipe Mesin', 'Detail': '4 - Langkah, SOHC, eSP'},
-        {'Fitur': 'Volume Langkah', 'Detail': '109,5CC'},
-        {'Fitur': 'Sistem Suplai Bahan Bakar', 'Detail': 'Injeksi (PGM-FI)'},
-        {'Fitur': 'Diameter X Langkah', 'Detail': '47.0 x 63.1 mm'},
-        {'Fitur': 'Tipe Transmisi', 'Detail': 'Otomatis, V-Matic'},
-        {'Fitur': 'Rasio Kompresi', 'Detail': '10.0 : 1'},
-        {'Fitur': 'Daya Maksimum', 'Detail': '6.6 kW (9.0 PS)/7.500 rpm'},
-        {'Fitur': 'Torsi Maksimum', 'Detail': '9.3 N,m (0.95 kgf.m)/5.500 rpm'},
+        {'Fitur': 'Tipe Mesin', 'Detail': '4-Langkah, SOHC, Silinder Tunggal'},
+        {'Fitur': 'Volume Langkah', 'Detail': '124,89 cc'},
+        {'Fitur': 'Sistem Suplai Bahan Bakar', 'Detail': 'PGM-FI (Programmed Fuel Injection)'},
+        {'Fitur': 'Diameter X Langkah', 'Detail': '52,4 x 57,9 mm'},
+        {'Fitur': 'Tipe Transmisi', 'Detail': 'Manual, 4-Kecepatan'},
+        {'Fitur': 'Pola Perpindahan Gigi', 'Detail': 'N - 1 - 2 - 3 - 4 - N (Rotary)'},
+        {'Fitur': 'Rasio Kompresi', 'Detail': '9,3 : 1'},
+        {'Fitur': 'Daya Maksimum', 'Detail': '7,40 kW (10,1 PS) / 8.000 rpm'},
+        {'Fitur': 'Torsi Maksimum', 'Detail': '9,30 Nm (0,95 kgf.m) / 4.000 rpm'},
         {'Fitur': 'Tipe Starter', 'Detail': 'Elektrik dan Kick Starter'},
+        {'Fitur': 'Sistem Pendingin', 'Detail': 'Pendingin Udara'},
         {
           'Fitur': 'Tipe Kopling',
-          'Detail': 'Otomatis, Sentrifugal, Tipe Kering'
+          'Detail': 'Multiplate Wet Clutch with Coil Spring'
         },
       ],
       'Rangka & Kaki-kaki': [
         {
           'Fitur': 'Tipe Rangka',
-          'Detail': 'Tulang Punggung eSAF (enhance Smart Architecture Frame)'
+          'Detail': 'Tulang Punggung (Backbone)'
         },
         {'Fitur': 'Tipe Suspensi Depan', 'Detail': 'Teleskopik'},
         {
           'Fitur': 'Tipe Suspensi Belakang',
-          'Detail': 'Lengan Ayun dengan Peredam Kejut Tunggal'
+          'Detail': 'Lengan Ayun dengan Suspensi Ganda'
         },
-        {'Fitur': 'Ukuran Ban Depan', 'Detail': '80/90 14 M/C Tubeless'},
-        {'Fitur': 'Ukuran Ban Belakang', 'Detail': '90/90 14 M/C Tubeless'},
+        {'Fitur': 'Ukuran Ban Depan', 'Detail': '70/90 - 17 M/C 38P'},
+        {'Fitur': 'Ukuran Ban Belakang', 'Detail': '80/90 - 17 M/C 44P'},
         {
           'Fitur': 'Rem Depan',
           'Detail': 'Cakram Hidrolik dengan Piston Tunggal'
         },
-        {'Fitur': 'Rem Belakang', 'Detail': 'Tromol'},
-        {'Fitur': 'Sistem Pengereman', 'Detail': 'Combi Brake System'},
+        {'Fitur': 'Rem Belakang', 'Detail': 'Cakram Hidrolik (CW) / Tromol (SW)'},
       ],
       'Dimensi & Berat': [
         {
           'Fitur': 'Panjang X Lebar X Tinggi',
-          'Detail': '1.877 x 669 x 1.074 mm (BeAT)'
+          'Detail': '1.918 x 709 x 1.101 mm'
         },
-        {'Fitur': 'Tinggi Tempat Duduk', 'Detail': '740 mm'},
-        {'Fitur': 'Jarak Sumbu Roda', 'Detail': '1.256 mm'},
-        {'Fitur': 'Jarak Terendah Ke Tanah', 'Detail': '147 mm'},
-        {'Fitur': 'Curb Weight', 'Detail': '89 Kg'},
+        {'Fitur': 'Tinggi Tempat Duduk', 'Detail': '770 mm'},
+        {'Fitur': 'Jarak Sumbu Roda', 'Detail': '1.235 mm'},
+        {'Fitur': 'Jarak Terendah Ke Tanah', 'Detail': '136,5 mm'},
+        {'Fitur': 'Curb Weight', 'Detail': '106 kg (CW) & 103 kg (SW)'},
       ],
       'Kapasitas': [
-        {'Fitur': 'Kapasitas Tangki Bahan Bakar', 'Detail': '4.2 Liter'},
+        {'Fitur': 'Kapasitas Tangki Bahan Bakar', 'Detail': '4,0 Liter'},
         {
           'Fitur': 'Kapasitas Minyak Pelumas',
-          'Detail': '0.65 Liter (Penggantian Periodik)'
+          'Detail': '0,7 Liter (Penggantian Periodik)'
         },
       ],
       'Kelistrikan': [
         {
           'Fitur': 'Tipe Baterai Atau Aki',
-          'Detail': 'BeAT MF 12V-3Ah (Tipe CBS) MF 12V-5Ah (Tipe CBS-ISS)'
+          'Detail': 'MF 12V-3Ah'
         },
-        {'Fitur': 'Sistem Pengapian', 'Detail': 'Full Transisterized, Baterai'},
-        {'Fitur': 'Tipe Busi', 'Detail': 'NGK MR9C-9N/DENSO U27EPR9-N9'},
+        {'Fitur': 'Sistem Pengapian', 'Detail': 'Full Transistorized'},
+        {'Fitur': 'Tipe Busi', 'Detail': 'NGK CPR6EA-9 atau ND U20EPR9'},
       ]
     },
   ),
   MotorData(
     imageUrls: [
       'https://ik.imagekit.io/zlt25mb52fx/ahmcdn/tr:w-550,f-auto/uploads/product/thumbnail/supra-gtr-150-4-27052021-092133.png',
-      'https://ik.imagekit.io/zlt25mb52fx/ahmcdn/uploads/product-draft/colors/deluxe-green-3-01022023-085857.jpg',
     ],
     name: 'GTR 150',
     price: 'Rp 25.180.000',
     specifications: {
       'Mesin': [
-        {'Fitur': 'Tipe Mesin', 'Detail': '4 - Langkah, SOHC, eSP'},
-        {'Fitur': 'Volume Langkah', 'Detail': '109,5CC'},
-        {'Fitur': 'Sistem Suplai Bahan Bakar', 'Detail': 'Injeksi (PGM-FI)'},
-        {'Fitur': 'Diameter X Langkah', 'Detail': '47.0 x 63.1 mm'},
-        {'Fitur': 'Tipe Transmisi', 'Detail': 'Otomatis, V-Matic'},
-        {'Fitur': 'Rasio Kompresi', 'Detail': '10.0 : 1'},
-        {'Fitur': 'Daya Maksimum', 'Detail': '6.6 kW (9.0 PS)/7.500 rpm'},
-        {'Fitur': 'Torsi Maksimum', 'Detail': '9.3 N,m (0.95 kgf.m)/5.500 rpm'},
+        {'Fitur': 'Tipe Mesin', 'Detail': '4-Langkah, DOHC 4-Katup, Silinder Tunggal'},
+        {'Fitur': 'Volume Langkah', 'Detail': '149,16 cc'},
+        {'Fitur': 'Sistem Suplai Bahan Bakar', 'Detail': 'PGM-FI (Programmed Fuel Injection)'},
+        {'Fitur': 'Diameter X Langkah', 'Detail': '57,3 x 57,8 mm'},
+        {'Fitur': 'Tipe Transmisi', 'Detail': 'Manual, 6-Kecepatan'},
+        {'Fitur': 'Pola Perpindahan Gigi', 'Detail': '1 - N - 2 - 3 - 4 - 5 - 6'},
+        {'Fitur': 'Rasio Kompresi', 'Detail': '11,3 : 1'},
+        {'Fitur': 'Daya Maksimum', 'Detail': '12,0 kW (16,3 PS) / 9.000 rpm'},
+        {'Fitur': 'Torsi Maksimum', 'Detail': '14,2 Nm (1,45 kgf.m) / 6.500 rpm'},
         {'Fitur': 'Tipe Starter', 'Detail': 'Elektrik dan Kick Starter'},
+        {'Fitur': 'Sistem Pendingin', 'Detail': 'Pendingin Cairan dengan Auto Fan'},
         {
           'Fitur': 'Tipe Kopling',
-          'Detail': 'Otomatis, Sentrifugal, Tipe Kering'
+          'Detail': 'Wet Multiplate with Coil Springs'
         },
       ],
       'Rangka & Kaki-kaki': [
         {
           'Fitur': 'Tipe Rangka',
-          'Detail': 'Tulang Punggung eSAF (enhance Smart Architecture Frame)'
+          'Detail': 'Twin Tube Steel'
         },
         {'Fitur': 'Tipe Suspensi Depan', 'Detail': 'Teleskopik'},
         {
           'Fitur': 'Tipe Suspensi Belakang',
-          'Detail': 'Lengan Ayun dengan Peredam Kejut Tunggal'
+          'Detail': 'Lengan Ayun dengan Suspensi Tunggal (Monoshock)'
         },
-        {'Fitur': 'Ukuran Ban Depan', 'Detail': '80/90 14 M/C Tubeless'},
-        {'Fitur': 'Ukuran Ban Belakang', 'Detail': '90/90 14 M/C Tubeless'},
+        {'Fitur': 'Ukuran Ban Depan', 'Detail': '90/80-17 46P Tubeless'},
+        {'Fitur': 'Ukuran Ban Belakang', 'Detail': '120/70-17 58P Tubeless'},
         {
           'Fitur': 'Rem Depan',
-          'Detail': 'Cakram Hidrolik dengan Piston Tunggal'
+          'Detail': 'Cakram Hidrolik'
         },
-        {'Fitur': 'Rem Belakang', 'Detail': 'Tromol'},
-        {'Fitur': 'Sistem Pengereman', 'Detail': 'Combi Brake System'},
+        {'Fitur': 'Rem Belakang', 'Detail': 'Cakram Hidrolik'},
       ],
       'Dimensi & Berat': [
         {
           'Fitur': 'Panjang X Lebar X Tinggi',
-          'Detail': '1.877 x 669 x 1.074 mm (BeAT)'
+          'Detail': '2.025 x 705 x 1.105 mm'
         },
-        {'Fitur': 'Tinggi Tempat Duduk', 'Detail': '740 mm'},
-        {'Fitur': 'Jarak Sumbu Roda', 'Detail': '1.256 mm'},
-        {'Fitur': 'Jarak Terendah Ke Tanah', 'Detail': '147 mm'},
-        {'Fitur': 'Curb Weight', 'Detail': '89 Kg'},
+        {'Fitur': 'Tinggi Tempat Duduk', 'Detail': '780 mm'},
+        {'Fitur': 'Jarak Sumbu Roda', 'Detail': '1.284 mm'},
+        {'Fitur': 'Jarak Terendah Ke Tanah', 'Detail': '150 mm'},
+        {'Fitur': 'Curb Weight', 'Detail': '119 kg'},
       ],
       'Kapasitas': [
-        {'Fitur': 'Kapasitas Tangki Bahan Bakar', 'Detail': '4.2 Liter'},
+        {'Fitur': 'Kapasitas Tangki Bahan Bakar', 'Detail': '4,5 Liter'},
         {
           'Fitur': 'Kapasitas Minyak Pelumas',
-          'Detail': '0.65 Liter (Penggantian Periodik)'
+          'Detail': '1,1 Liter (Penggantian Periodik)'
         },
       ],
       'Kelistrikan': [
         {
           'Fitur': 'Tipe Baterai Atau Aki',
-          'Detail': 'BeAT MF 12V-3Ah (Tipe CBS) MF 12V-5Ah (Tipe CBS-ISS)'
+          'Detail': 'MF 12V-5Ah'
         },
-        {'Fitur': 'Sistem Pengapian', 'Detail': 'Full Transisterized, Baterai'},
-        {'Fitur': 'Tipe Busi', 'Detail': 'NGK MR9C-9N/DENSO U27EPR9-N9'},
+        {'Fitur': 'Sistem Pengapian', 'Detail': 'Full Transistorized'},
+        {'Fitur': 'Tipe Busi', 'Detail': 'NGK MR9C-9N atau ND U27EPR-N9'},
       ]
     },
   ),
   MotorData(
     imageUrls: [
       'https://ik.imagekit.io/zlt25mb52fx/ahmcdn/tr:w-550,f-auto/uploads/product/thumbnail/thumbnail-product-upload-3-1-02082021-074747.png',
-      'https://ik.imagekit.io/zlt25mb52fx/ahmcdn/uploads/product-draft/colors/deluxe-green-3-01022023-085857.jpg',
     ],
     name: 'Supercub C125',
     price: 'Rp 77.160.000',
     specifications: {
       'Mesin': [
-        {'Fitur': 'Tipe Mesin', 'Detail': '4 - Langkah, SOHC, eSP'},
-        {'Fitur': 'Volume Langkah', 'Detail': '109,5CC'},
-        {'Fitur': 'Sistem Suplai Bahan Bakar', 'Detail': 'Injeksi (PGM-FI)'},
-        {'Fitur': 'Diameter X Langkah', 'Detail': '47.0 x 63.1 mm'},
-        {'Fitur': 'Tipe Transmisi', 'Detail': 'Otomatis, V-Matic'},
-        {'Fitur': 'Rasio Kompresi', 'Detail': '10.0 : 1'},
-        {'Fitur': 'Daya Maksimum', 'Detail': '6.6 kW (9.0 PS)/7.500 rpm'},
-        {'Fitur': 'Torsi Maksimum', 'Detail': '9.3 N,m (0.95 kgf.m)/5.500 rpm'},
-        {'Fitur': 'Tipe Starter', 'Detail': 'Elektrik dan Kick Starter'},
+        {'Fitur': 'Tipe Mesin', 'Detail': '4-Langkah, SOHC 2-Katup, Silinder Tunggal'},
+        {'Fitur': 'Volume Langkah', 'Detail': '124 cc'},
+        {'Fitur': 'Sistem Suplai Bahan Bakar', 'Detail': 'PGM-FI (Programmed Fuel Injection)'},
+        {'Fitur': 'Diameter X Langkah', 'Detail': '50,0 x 63,1 mm'},
+        {'Fitur': 'Tipe Transmisi', 'Detail': 'Manual, 4-Kecepatan'},
+        {'Fitur': 'Pola Perpindahan Gigi', 'Detail': 'N - 1 - 2 - 3 - 4'},
+        {'Fitur': 'Rasio Kompresi', 'Detail': '10,0 : 1'},
+        {'Fitur': 'Daya Maksimum', 'Detail': '7,2 kW (9,8 PS) / 7.500 rpm'},
+        {'Fitur': 'Torsi Maksimum', 'Detail': '10,4 Nm / 6.250 rpm'},
+        {'Fitur': 'Tipe Starter', 'Detail': 'Elektrik'},
+        {'Fitur': 'Sistem Pendingin', 'Detail': 'Pendingin Udara'},
         {
           'Fitur': 'Tipe Kopling',
-          'Detail': 'Otomatis, Sentrifugal, Tipe Kering'
+          'Detail': 'Wet Multiplate Centrifugal Clutch'
         },
       ],
       'Rangka & Kaki-kaki': [
         {
           'Fitur': 'Tipe Rangka',
-          'Detail': 'Tulang Punggung eSAF (enhance Smart Architecture Frame)'
+          'Detail': 'Back Bone Steel'
         },
         {'Fitur': 'Tipe Suspensi Depan', 'Detail': 'Teleskopik'},
         {
           'Fitur': 'Tipe Suspensi Belakang',
-          'Detail': 'Lengan Ayun dengan Peredam Kejut Tunggal'
+          'Detail': 'Lengan Ayun dengan Suspensi Ganda'
         },
-        {'Fitur': 'Ukuran Ban Depan', 'Detail': '80/90 14 M/C Tubeless'},
-        {'Fitur': 'Ukuran Ban Belakang', 'Detail': '90/90 14 M/C Tubeless'},
+        {'Fitur': 'Ukuran Ban Depan', 'Detail': '70/90-17 M/C 38P Tubeless'},
+        {'Fitur': 'Ukuran Ban Belakang', 'Detail': '80/90-17 M/C 50P Tubeless'},
         {
           'Fitur': 'Rem Depan',
-          'Detail': 'Cakram Hidrolik dengan Piston Tunggal'
+          'Detail': 'Cakram Hidrolik 220 mm dengan Single Channel ABS'
         },
-        {'Fitur': 'Rem Belakang', 'Detail': 'Tromol'},
-        {'Fitur': 'Sistem Pengereman', 'Detail': 'Combi Brake System'},
+        {'Fitur': 'Rem Belakang', 'Detail': 'Tromol (Mechanical Leading Trailing)'},
       ],
       'Dimensi & Berat': [
         {
           'Fitur': 'Panjang X Lebar X Tinggi',
-          'Detail': '1.877 x 669 x 1.074 mm (BeAT)'
+          'Detail': '1.915 x 720 x 1.000 mm'
         },
-        {'Fitur': 'Tinggi Tempat Duduk', 'Detail': '740 mm'},
-        {'Fitur': 'Jarak Sumbu Roda', 'Detail': '1.256 mm'},
-        {'Fitur': 'Jarak Terendah Ke Tanah', 'Detail': '147 mm'},
-        {'Fitur': 'Curb Weight', 'Detail': '89 Kg'},
+        {'Fitur': 'Tinggi Tempat Duduk', 'Detail': '780 mm'},
+        {'Fitur': 'Jarak Sumbu Roda', 'Detail': '1.245 mm'},
+        {'Fitur': 'Jarak Terendah Ke Tanah', 'Detail': '125 mm'},
+        {'Fitur': 'Curb Weight', 'Detail': '110 kg'},
       ],
       'Kapasitas': [
-        {'Fitur': 'Kapasitas Tangki Bahan Bakar', 'Detail': '4.2 Liter'},
+        {'Fitur': 'Kapasitas Tangki Bahan Bakar', 'Detail': '3,7 Liter'},
         {
           'Fitur': 'Kapasitas Minyak Pelumas',
-          'Detail': '0.65 Liter (Penggantian Periodik)'
+          'Detail': '0,8 Liter (Penggantian Periodik)'
         },
       ],
       'Kelistrikan': [
         {
           'Fitur': 'Tipe Baterai Atau Aki',
-          'Detail': 'BeAT MF 12V-3Ah (Tipe CBS) MF 12V-5Ah (Tipe CBS-ISS)'
+          'Detail': 'MF 12V-3Ah (YTZ4V)'
         },
-        {'Fitur': 'Sistem Pengapian', 'Detail': 'Full Transisterized, Baterai'},
-        {'Fitur': 'Tipe Busi', 'Detail': 'NGK MR9C-9N/DENSO U27EPR9-N9'},
+        {'Fitur': 'Sistem Pengapian', 'Detail': 'Full Transistorized'},
+        {'Fitur': 'Tipe Busi', 'Detail': 'NGK CPR7EA-9S'},
       ]
     },
   ),
   MotorData(
     imageUrls: [
       'https://ik.imagekit.io/zlt25mb52fx/ahmcdn/tr:w-550,f-auto/uploads/product/thumbnail/ct125-400x300-3-14062023-040229.png',
-      'https://ik.imagekit.io/zlt25mb52fx/ahmcdn/uploads/product-draft/colors/deluxe-green-3-01022023-085857.jpg',
     ],
     name: 'CT125',
     price: 'Rp 81.400.000',
     specifications: {
       'Mesin': [
-        {'Fitur': 'Tipe Mesin', 'Detail': '4 - Langkah, SOHC, eSP'},
-        {'Fitur': 'Volume Langkah', 'Detail': '109,5CC'},
-        {'Fitur': 'Sistem Suplai Bahan Bakar', 'Detail': 'Injeksi (PGM-FI)'},
-        {'Fitur': 'Diameter X Langkah', 'Detail': '47.0 x 63.1 mm'},
-        {'Fitur': 'Tipe Transmisi', 'Detail': 'Otomatis, V-Matic'},
-        {'Fitur': 'Rasio Kompresi', 'Detail': '10.0 : 1'},
-        {'Fitur': 'Daya Maksimum', 'Detail': '6.6 kW (9.0 PS)/7.500 rpm'},
-        {'Fitur': 'Torsi Maksimum', 'Detail': '9.3 N,m (0.95 kgf.m)/5.500 rpm'},
+        {'Fitur': 'Tipe Mesin', 'Detail': '4-Langkah, SOHC 2-Katup, Silinder Tunggal'},
+        {'Fitur': 'Volume Langkah', 'Detail': '124 cc'},
+        {'Fitur': 'Sistem Suplai Bahan Bakar', 'Detail': 'PGM-FI (Programmed Fuel Injection)'},
+        {'Fitur': 'Diameter X Langkah', 'Detail': '50,0 x 63,1 mm'},
+        {'Fitur': 'Tipe Transmisi', 'Detail': 'Manual, 4-Kecepatan'},
+        {'Fitur': 'Pola Perpindahan Gigi', 'Detail': 'N - 1 - 2 - 3 - 4'},
+        {'Fitur': 'Rasio Kompresi', 'Detail': '10,0 : 1'},
+        {'Fitur': 'Daya Maksimum', 'Detail': '6,76 kW (9,2 PS) / 6.250 rpm'},
+        {'Fitur': 'Torsi Maksimum', 'Detail': '10,8 Nm / 4.750 rpm'},
         {'Fitur': 'Tipe Starter', 'Detail': 'Elektrik dan Kick Starter'},
+        {'Fitur': 'Sistem Pendingin', 'Detail': 'Pendingin Udara'},
         {
           'Fitur': 'Tipe Kopling',
-          'Detail': 'Otomatis, Sentrifugal, Tipe Kering'
+          'Detail': 'Wet Multiplate Centrifugal Clutch'
         },
       ],
       'Rangka & Kaki-kaki': [
         {
           'Fitur': 'Tipe Rangka',
-          'Detail': 'Tulang Punggung eSAF (enhance Smart Architecture Frame)'
+          'Detail': 'Back Bone Steel'
         },
-        {'Fitur': 'Tipe Suspensi Depan', 'Detail': 'Teleskopik'},
+        {'Fitur': 'Tipe Suspensi Depan', 'Detail': 'Teleskopik (110 mm travel)'},
         {
           'Fitur': 'Tipe Suspensi Belakang',
-          'Detail': 'Lengan Ayun dengan Peredam Kejut Tunggal'
+          'Detail': 'Lengan Ayun dengan Suspensi Ganda'
         },
-        {'Fitur': 'Ukuran Ban Depan', 'Detail': '80/90 14 M/C Tubeless'},
-        {'Fitur': 'Ukuran Ban Belakang', 'Detail': '90/90 14 M/C Tubeless'},
+        {'Fitur': 'Ukuran Ban Depan', 'Detail': '80/90-17M/C 44P (dengan ban dalam)'},
+        {'Fitur': 'Ukuran Ban Belakang', 'Detail': '80/90-17M/C 50P (dengan ban dalam)'},
         {
           'Fitur': 'Rem Depan',
-          'Detail': 'Cakram Hidrolik dengan Piston Tunggal'
+          'Detail': 'Cakram Hidrolik 220 mm dengan Single Channel ABS'
         },
-        {'Fitur': 'Rem Belakang', 'Detail': 'Tromol'},
-        {'Fitur': 'Sistem Pengereman', 'Detail': 'Combi Brake System'},
+        {'Fitur': 'Rem Belakang', 'Detail': 'Cakram Hidrolik 190 mm'},
       ],
       'Dimensi & Berat': [
         {
           'Fitur': 'Panjang X Lebar X Tinggi',
-          'Detail': '1.877 x 669 x 1.074 mm (BeAT)'
+          'Detail': '1.961 x 805 x 1.085 mm'
         },
-        {'Fitur': 'Tinggi Tempat Duduk', 'Detail': '740 mm'},
-        {'Fitur': 'Jarak Sumbu Roda', 'Detail': '1.256 mm'},
-        {'Fitur': 'Jarak Terendah Ke Tanah', 'Detail': '147 mm'},
-        {'Fitur': 'Curb Weight', 'Detail': '89 Kg'},
+        {'Fitur': 'Tinggi Tempat Duduk', 'Detail': '800 mm'},
+        {'Fitur': 'Jarak Sumbu Roda', 'Detail': '1.258 mm'},
+        {'Fitur': 'Jarak Terendah Ke Tanah', 'Detail': '165 mm'},
+        {'Fitur': 'Curb Weight', 'Detail': '116 kg'},
       ],
       'Kapasitas': [
-        {'Fitur': 'Kapasitas Tangki Bahan Bakar', 'Detail': '4.2 Liter'},
+        {'Fitur': 'Kapasitas Tangki Bahan Bakar', 'Detail': '5,3 Liter'},
         {
           'Fitur': 'Kapasitas Minyak Pelumas',
-          'Detail': '0.65 Liter (Penggantian Periodik)'
+          'Detail': '0,8 Liter (Penggantian Periodik)'
         },
       ],
       'Kelistrikan': [
         {
           'Fitur': 'Tipe Baterai Atau Aki',
-          'Detail': 'BeAT MF 12V-3Ah (Tipe CBS) MF 12V-5Ah (Tipe CBS-ISS)'
+          'Detail': 'MF 12V-3Ah (YTZ4V)'
         },
-        {'Fitur': 'Sistem Pengapian', 'Detail': 'Full Transisterized, Baterai'},
-        {'Fitur': 'Tipe Busi', 'Detail': 'NGK MR9C-9N/DENSO U27EPR9-N9'},
+        {'Fitur': 'Sistem Pengapian', 'Detail': 'Full Transistorized'},
+        {'Fitur': 'Tipe Busi', 'Detail': 'NGK CPR7EA-9S'},
       ]
     },
   ),
@@ -1789,7 +1788,6 @@ final List<MotorData> evData = [
   MotorData(
     imageUrls: [
       'https://ik.imagekit.io/zlt25mb52fx/ahmcdn/tr:w-550,f-auto/uploads/product/thumbnail/em1-putih-samping-400x300-tr-2-11082023-064650.png',
-      'https://ik.imagekit.io/zlt25mb52fx/ahmcdn/uploads/product-draft/colors/deluxe-green-3-01022023-085857.jpg',
     ],
     name: 'EM1 e:',
     price: 'Rp 45.000.000',

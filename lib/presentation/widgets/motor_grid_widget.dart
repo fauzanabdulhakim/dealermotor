@@ -1,7 +1,7 @@
 // Komponen grid katalog motor responsif multi-platform (Mobile, Tablet, Desktop/Web).
 // Menggunakan LayoutBuilder untuk menghitung rasio aspek dan kolom secara dinamis tanpa layout overflow.
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../../domain/models/motor.dart';
 import 'motor_card.dart';
 

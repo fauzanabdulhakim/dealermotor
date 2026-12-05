@@ -99,7 +99,7 @@ class Motor {
         other.description == description &&
         listEquals(other.images, images) &&
         listEquals(other.colors, colors) &&
-        mapEquals(other.specifications, specifications);
+        _specificationsEquals(other.specifications, specifications);
   }
 
   @override
@@ -111,7 +111,41 @@ class Motor {
         description,
         Object.hashAll(images),
         Object.hashAll(colors),
+        _specificationsHashCode(specifications),
       );
+
+  /// Membandingkan dua peta spesifikasi bersarang secara mendalam (deep equality).
+  static bool _specificationsEquals(
+    Map<String, Map<String, String>> a,
+    Map<String, Map<String, String>> b,
+  ) {
+    if (identical(a, b)) return true;
+    if (a.length != b.length) return false;
+    for (final entry in a.entries) {
+      if (!b.containsKey(entry.key)) return false;
+      if (!mapEquals(entry.value, b[entry.key])) return false;
+    }
+    return true;
+  }
+
+  /// Menghitung nilai hash yang konsisten dan tidak bergantung urutan kunci
+  /// untuk peta spesifikasi bersarang.
+  static int _specificationsHashCode(
+    Map<String, Map<String, String>> specs,
+  ) {
+    return Object.hashAllUnordered(
+      specs.entries.map(
+        (group) => Object.hash(
+          group.key,
+          Object.hashAllUnordered(
+            group.value.entries.map(
+              (item) => Object.hash(item.key, item.value),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
 
   @override
   String toString() => 'Motor(id: $id, name: $name, category: ${category.name}, price: $price)';

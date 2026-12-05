@@ -104,6 +104,48 @@ void main() {
       expect(sampleMotor == copy, isTrue);
       expect(sampleMotor.hashCode, copy.hashCode);
     });
+
+    test('deep equality dan hashCode membandingkan isi nested map specifications', () {
+      // Instans baru dengan struktur map spesifikasi identik namun referensi objek berbeda
+      final sameSpecsDifferentInstance = Motor(
+        id: 'beat-deluxe',
+        name: 'BeAT Deluxe',
+        category: MotorCategory.matic,
+        price: 18900000,
+        description: 'Motor matic irit dan gesit.',
+        images: ['https://example.com/beat1.png', 'https://example.com/beat2.png'],
+        colors: ['Black', 'Green'],
+        specifications: {
+          'Mesin': {
+            'Kapasitas': '110 cc',
+            'Tipe Mesin': '4-Langkah SOHC',
+          },
+        },
+      );
+
+      expect(sampleMotor == sameSpecsDifferentInstance, isTrue);
+      expect(sampleMotor.hashCode, sameSpecsDifferentInstance.hashCode);
+
+      // Instans dengan perbedaan satu nilai pada nested map spesifikasi
+      final differentNestedSpec = Motor(
+        id: 'beat-deluxe',
+        name: 'BeAT Deluxe',
+        category: MotorCategory.matic,
+        price: 18900000,
+        description: 'Motor matic irit dan gesit.',
+        images: ['https://example.com/beat1.png', 'https://example.com/beat2.png'],
+        colors: ['Black', 'Green'],
+        specifications: {
+          'Mesin': {
+            'Tipe Mesin': '4-Langkah SOHC',
+            'Kapasitas': '125 cc',
+          },
+        },
+      );
+
+      expect(sampleMotor == differentNestedSpec, isFalse);
+      expect(sampleMotor.hashCode == differentNestedSpec.hashCode, isFalse);
+    });
   });
 
   group('BannerPromo Entity', () {

@@ -186,4 +186,69 @@ void main() {
           reason: 'Motor EV tidak boleh memiliki volume silinder 109,5cc');
     });
   });
+
+  group('MotorRepository - Validasi Integritas Katalog 26 Model', () {
+    test(
+      'Tidak ada model non-BeAT yang memakai URL gambar BeAT Deluxe Green atau teks BeAT di spesifikasi',
+      () async {
+        final motors = await repository.getAllMotors();
+        expect(motors.length, 26);
+
+        const beatDeluxeGreenUrl = 'deluxe-green-3-01022023-085857.jpg';
+        const beatModelNames = {'BeAT', 'BeAT Street'};
+
+        for (final motor in motors) {
+          if (beatModelNames.contains(motor.name)) {
+            continue;
+          }
+
+          // Pastikan tidak ada URL foto duplikat Honda BeAT Deluxe Green
+          final hasDuplicateBeatImage = motor.images.any(
+            (url) => url.contains(beatDeluxeGreenUrl),
+          );
+          expect(
+            hasDuplicateBeatImage,
+            isFalse,
+            reason:
+                'Model ${motor.name} tidak boleh memiliki URL gambar BeAT Deluxe Green',
+          );
+
+          // Pastikan tidak ada sisa copy-paste spesifikasi Honda BeAT
+          final specDump = motor.specifications.entries
+              .map(
+                (group) =>
+                    '${group.key} ${group.value.keys.join(' ')} ${group.value.values.join(' ')}',
+              )
+              .join(' ')
+              .toLowerCase();
+
+          expect(
+            specDump.contains('beat'),
+            isFalse,
+            reason:
+                'Spesifikasi model ${motor.name} tidak boleh menyebut "BeAT"',
+          );
+          expect(
+            specDump.contains('109,5cc'),
+            isFalse,
+            reason:
+                'Spesifikasi model ${motor.name} tidak boleh memuat kapasitas mesin BeAT 109,5CC',
+          );
+        }
+      },
+    );
+
+    test(
+      'Model Forza memiliki spesifikasi Rem Belakang cakram hidrolis ABS tanpa duplikasi Tromol',
+      () async {
+        final forza = await repository.getMotorById('forza');
+        expect(forza, isNotNull);
+
+        final remBelakang = forza!.specifications['Rangka & Kaki-kaki']?['Rem Belakang'];
+        expect(remBelakang, isNotNull);
+        expect(remBelakang!.toLowerCase(), contains('disc'));
+        expect(remBelakang.toLowerCase(), isNot(contains('tromol')));
+      },
+    );
+  });
 }

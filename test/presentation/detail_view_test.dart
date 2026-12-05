@@ -8,7 +8,7 @@ import 'package:dealermotor/domain/models/motor.dart';
 import 'package:dealermotor/domain/models/motor_category.dart';
 import 'package:dealermotor/model/motordata.dart';
 import 'package:dealermotor/presentation/widgets/credit_simulation_widget.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {
